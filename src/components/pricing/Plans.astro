@@ -338,6 +338,10 @@ const arrow = (plan: (typeof plans)[number]) => plan.id === 'pro'
     display: none;
   }
 
+  .plan__offer s {
+    color: var(--color-text-tertiary-default);
+  }
+
   .plans__cards {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -390,6 +394,7 @@ const arrow = (plan: (typeof plans)[number]) => plan.id === 'pro'
     flex-shrink: 0;
     width: var(--control-icon-600);
     height: var(--control-icon-600);
+    color: var(--color-icon-brand-default);
   }
 
   .plan__features li span {
