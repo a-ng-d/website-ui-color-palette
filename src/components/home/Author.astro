@@ -1,0 +1,90 @@
+---
+import { Image } from 'astro:assets'
+import portrait from '@/assets/brand/author-aurelien-grimaud.png'
+import Tag from '@/components/ui/Tag.astro'
+import { links, site } from '@/config/site'
+
+const authorLinks = [
+  { label: 'Yelbolt', href: site.publisher.url },
+  { label: 'Unoff', href: links.unoff },
+]
+---
+
+<section
+  class="section author"
+  aria-labelledby="author-title"
+>
+  <div class="author__card surface-card">
+    <Image
+      class="author__portrait"
+      src={portrait}
+      alt={site.author.name}
+      width={166}
+      height={166}
+      loading="lazy"
+    />
+    <div class="author__text">
+      <h2
+        class="t-section-title"
+        id="author-title"
+      >
+        “Accessible color shouldn’t be guesswork. So I built the tool I needed.”
+      </h2>
+      <p class="t-accent">
+        I’m Aurélien Grimaud. I created UI Color Palette, a mini-app available
+        on the web, Figma, Penpot, Sketch, and Framer, and founded Yelbolt to
+        keep building and helping others do the same, starting with Unoff, a
+        toolkit for plugin makers.
+      </p>
+      <div class="author__links">
+        {authorLinks.map((link) => (
+          <Tag href={link.href}>{link.label}</Tag>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .author__card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-gap-800);
+    border-color: var(--site-border-soft);
+    background-color: var(--site-surface);
+    padding: var(--layout-section-gap) var(--space-inset-800);
+    min-height: 640px;
+  }
+
+  .author__card :global(.author__portrait) {
+    flex-shrink: 0;
+    border-radius: var(--site-radius-card);
+    width: 166px;
+    height: 166px;
+    object-fit: cover;
+  }
+
+  .author__text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-gap-400);
+    max-width: var(--layout-content-max);
+  }
+
+  .author__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-gap-200);
+  }
+
+  @media (max-width: 799.98px) {
+    .author__card {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: var(--space-inset-600);
+      min-height: 0;
+    }
+  }
+</style>

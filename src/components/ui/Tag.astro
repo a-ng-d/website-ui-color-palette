@@ -2,12 +2,17 @@
 interface Props {
   size?: 'small' | 'large'
   as?: 'span' | 'p'
+  href?: string
 }
 
-const { size = 'small', as: Tag = 'span' } = Astro.props
+const { size = 'small', as = 'span', href } = Astro.props
+const Tag = href ? 'a' : as
 ---
 
-<Tag class:list={['tag', `tag--${size}`]}>
+<Tag
+  class:list={['tag', `tag--${size}`]}
+  href={href}
+>
   <slot name="start" />
   <slot />
 </Tag>
@@ -25,6 +30,14 @@ const { size = 'small', as: Tag = 'span' } = Astro.props
     color: var(--site-ink);
     font-weight: var(--text-weight-text);
     letter-spacing: var(--text-body-tracking);
+  }
+
+  a.tag {
+    text-decoration: none;
+  }
+
+  a.tag:hover {
+    background-color: var(--color-background-secondary-hover);
   }
 
   .tag--small {
