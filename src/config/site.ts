@@ -8,12 +8,16 @@ export const site = {
   url: 'https://ui-color-palette.com',
   appUrl: 'https://app.ui-color-palette.com',
   /**
-   * Reference palette maintained by the team, embedded in the home hero.
+   * Read-only palette embed shown in the home hero: a new random palette on
+   * every load, with a "Create from this palette" button that opens the app.
+   * Use `/embed/<palette id>` for a fixed (published and shared) palette.
    * Set PUBLIC_DEMO_PALETTE_URL in .env.local to test a local app build.
    */
   demoPaletteUrl:
     import.meta.env.PUBLIC_DEMO_PALETTE_URL ??
-    'https://app.ui-color-palette.com/palettes/f47fc3e0ad5',
+    'https://app.ui-color-palette.com/embed/random',
+  /** Where the hero sends visitors when the embed can't run (no JS). */
+  demoFallbackUrl: 'https://app.ui-color-palette.com/start',
   locale: 'en',
   defaultTitle: 'UI Color Palette — WCAG Color Palettes for UI',
   defaultDescription:
