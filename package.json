@@ -1,6 +1,6 @@
 {
   "name": "website-ui-color-palette",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "Static website for UI Color Palette (ui-color-palette.com), built with Astro.",
