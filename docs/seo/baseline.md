@@ -2,6 +2,17 @@
 
 Aggregated figures only. Raw exports stay out of the repository (see [00-measurement.md](00-measurement.md)).
 
+## 2026-11-29 — Google Search Console, last 28 days
+
+- **Source**: domain property, search type Web, 2026-11-02 → 2026-11-29. No query × page view.
+- **Totals**: 163 clicks, ~11,290 impressions, CTR 1.44%.
+- **Devices**: desktop 147 clicks / 7,415 impressions (position 13.8); mobile 15 / 3,779 (21.0); tablet 1 / 95.
+- **Top countries (clicks)**: US 48, India 13, France 11, Brazil 6, Australia 6.
+- **Split by host**: the site gets ~147 clicks (~90%), the docs ~17, `app.` and `auth.` 0.
+- **Last week (Nov 23–29)**: 59 clicks and 5,515 impressions, so ~8.4 clicks and ~790 impressions a day.
+
+Details and triage: [reports/2026-11.md](reports/2026-11.md).
+
 ## 2026-10-28 — Google Search Console, last 6 months
 
 - **Source**: the domain property `ui-color-palette.com`. It covers the site, `docs.`, `auth.`, `app.` and `plugin.`.

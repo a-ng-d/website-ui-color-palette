@@ -1,6 +1,6 @@
 # Phase 3 bis — Blog media (clips and last captures)
 
-- **Status**: Draft (deferred by the product owner on 2026-11-04; phase 3 content is done and scheduled without these items)
+- **Status**: Accepted (deferred on 2026-11-04; resumed on 2026-12-02 in [06-next-cycle.md](06-next-cycle.md), workstream A)
 - **Package(s) concerned**: `website-ui-color-palette` (`src/content/blog/`, `public/videos/`, `.claude/agents/`, `scripts/capture/`)
 - **Related spec**: [03-blog-clusters.md](03-blog-clusters.md), skills `ui-color-palette-blog-writing` and `screenstudio-macos-automation`
 
@@ -42,7 +42,18 @@ Not planned unless the product owner asks: clips for #1, #3 and #5, which have n
 
 ## Suggested order
 
-#11, #7, #2, #15, #14, #4 (web app), then #13 and #8 by hand.
+By publication date first, so that the December articles ship with their clip:
+
+| Order | Article | Deadline |
+| --- | --- | --- |
+| 1 | #13 Penpot, by hand | before 2026-12-15 |
+| 2 | #14 AI from a prompt | before 2026-12-18 |
+| 3 | #15 Image | before 2026-12-22 |
+| 4 | #11, #7, #2, #4 (web app, already live) | retrofit, by 2027-01-04 |
+| 5 | #8 Claude desktop, by hand | retrofit |
+| Optional | #1 and #3, the two top-traffic articles (10 and 8 clicks in November) | product-owner decision |
+
+Wave 2 does not add to this list: its media ships with each article (see [03c-blog-wave-2.md](03c-blog-wave-2.md)).
 
 ## Acceptance criteria
 
@@ -67,3 +78,4 @@ Not planned unless the product owner asks: clips for #1, #3 and #5, which have n
 | Date | Change |
 | ---- | ------ |
 | 2026-11-04 | Created: capture agents and toolkit written, one clip done (`lch-vs-oklch-for-design-systems`), the rest deferred |
+| 2026-12-02 | Resumed: order set by publication date, optional clips for #1 and #3 put to the product owner |

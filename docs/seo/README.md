@@ -1,7 +1,7 @@
 # SEO / GEO program — ui-color-palette.com
 
-- **Status**: Accepted (Phase 1 in progress, Phase 2 done, Phase 3 in progress, Phases 0, 4–5 Draft)
-- **Package(s) concerned**: `website-ui-color-palette`, and `docs-ui-color-palette`, which drives ~65% of organic clicks (see [baseline.md](baseline.md))
+- **Status**: Accepted (Phases 2 and 3 done; next cycle December 2026 → February 2027 in [06-next-cycle.md](06-next-cycle.md))
+- **Package(s) concerned**: `website-ui-color-palette`, and `docs-ui-color-palette` (~65% of organic clicks at the baseline, ~10% in November 2026; see [baseline.md](baseline.md))
 - **Owner workflow**: `site-orchestrator` → `blog-writer` / `seo-reviewer` / `fact-checker` / `style-guardian`
 
 ## Goal
@@ -20,15 +20,17 @@ Target at 3 months: **~70 useful URLs** and a measurable lift in impressions, cl
 
 | Phase | Spec | Status |
 | --- | --- | --- |
-| 0 — Measurement & baseline | [00-measurement.md](00-measurement.md) | Draft |
+| 0 — Measurement & baseline | [00-measurement.md](00-measurement.md) | In progress: baseline done; query × page export, Bing, IndexNow, AI panel and UTMs open (workstream C) |
 | 1 — Technical foundations | Implemented on branch `seo/phase-1` (see below) | In progress |
 | 1b — Indexation recovery (site, docs, app subdomains) — **priority 1** | [01-indexation-recovery.md](01-indexation-recovery.md) | Draft |
-| Baseline figures | [baseline.md](baseline.md) | 2026-10-28 |
+| Baseline figures | [baseline.md](baseline.md) | 2026-10-28, 2026-11-29 |
 | 2 — Capability, comparison, platform and glossary pages | [02-capability-pages.md](02-capability-pages.md) | Done (follow-ups open) |
-| 3 — Blog topic clusters | [03-blog-clusters.md](03-blog-clusters.md) | In progress (branch `seo/phase-3`) |
-| 3 bis — Blog media: clips and last captures | [03b-blog-media.md](03b-blog-media.md) | Draft (deferred) |
-| 4 — Off-site authority & AI-source presence | [04-off-site-authority.md](04-off-site-authority.md) | Draft |
-| 5 — Monthly optimization loop | [05-optimization-loop.md](05-optimization-loop.md) | Draft |
+| 3 — Blog topic clusters (wave 1, #1–15) | [03-blog-clusters.md](03-blog-clusters.md) | Done (scheduled until 2026-12-22) |
+| 3 bis — Blog media: clips and last captures | [03b-blog-media.md](03b-blog-media.md) | Accepted (resumed, ordered by publication date) |
+| 3 ter — Blog wave 2 (#16–23) | [03c-blog-wave-2.md](03c-blog-wave-2.md) | Draft (topics to approve) |
+| 4 — Off-site authority & AI-source presence | [04-off-site-authority.md](04-off-site-authority.md) | Draft (starts January 2027, workstream F) |
+| 5 — Monthly optimization loop | [05-optimization-loop.md](05-optimization-loop.md) | Running: [reports/](reports/) from November 2026 |
+| Next cycle — December 2026 → February 2027 (workstreams A–F, embed, targets) | [06-next-cycle.md](06-next-cycle.md) | Draft (decisions open) |
 
 ## Non-negotiable rules ("do not distort")
 
@@ -84,6 +86,8 @@ Target at 3 months: **~70 useful URLs** and a measurable lift in impressions, cl
 | 6–8 | Lot D (glossary) and Lot B (comparisons) |
 | Ongoing | Blog at 2/week, Phase 4, monthly loop (Phase 5) |
 
+From December 2026, the timeline is the calendar in [06-next-cycle.md](06-next-cycle.md#calendar).
+
 ## Phase 1 — scope (reference)
 
 1. `/blog` index and a Blog link in the nav and footer.
@@ -107,3 +111,4 @@ See the branch diff for the exact files.
 | Date | Change |
 | ---- | ------ |
 | 2026-10-26 | Created. Phase 1 started, Phases 0 and 2–5 specified. |
+| 2026-12-02 | November report (first Phase 5 run), next cycle (06), wave 2 (03c), media resumed (03b); phase statuses updated |
