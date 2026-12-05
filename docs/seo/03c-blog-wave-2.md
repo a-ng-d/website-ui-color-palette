@@ -120,10 +120,11 @@ Drafting starts in December, so that #16–#18 are reviewed before 2026-12-22.
 
 | # | Slug | Status | Open before merge |
 |---|---|---|---|
-| | | | |
+| 16 | `color-harmony-rules-for-ui-palettes` (pubDate 2027-01-08) | Done 2026-12-05: SEO review and fact-check applied; cover and `same-hsl-lightness` diagram in Figma (UICP Log → Blog, x 28800); clip `public/videos/color-harmony-rules-for-ui-palettes-color-wheel.mp4`, 23 s (base `#2F6FDC`: the base hex field did not apply typed values, fixed in the plugin) | On or after 2027-01-08: add to `glossary.ts` (`color-harmony`, a third `why` line linking the post) and to the pillar FAQ item "Do harmony colors pass WCAG contrast?" (`article: { lead: 'Full guide', post: 'color-harmony-rules-for-ui-palettes' }`) |
 
 ## History
 
 | Date | Change |
 | ---- | ------ |
 | 2026-12-02 | Created from the November report: eight articles and one optional recap, schedule from 2027-01-05 |
+| 2026-12-05 | Drafting started with #16: article, cover and diagram (Figma), clip and reviews in progress |

@@ -1901,7 +1901,7 @@ export const wheelPage: CapabilityPage = {
       {
         question: 'Which harmony rules can I use?',
         answer:
-          'Five in the design-tool plugins: analogous, complementary, compound, triadic and tetradic. Through the MCP server, create_color_harmony adds a square rule and lets you set the analogous spread.',
+          'Five in the design-tool plugins: analogous, complementary, compound, triadic and tetradic. Through the MCP server, create_color_harmony also accepts a square type, which gives the same hues as tetradic, and lets you set the analogous spread.',
       },
       {
         question: 'Do harmony colors pass WCAG contrast?',
