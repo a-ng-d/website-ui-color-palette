@@ -56,7 +56,7 @@ Apps that still use Views keep colors in `res/values/colors.xml` as `<color>` re
 
 ## 1 · Build the palette in Figma
 
-Add your source colors, for example a Blue at `#2563EB`, and pick a scale. The Tailwind and Material 3 presets are free with fixed stops. A Custom set lets you choose your stops: up to 6 on /basic, 24 on /pro.
+Add your source colors, for example a Blue at `#2563EB`, and pick a scale. The Tailwind and Material 3 presets are free with fixed stops. A Custom set lets you choose your stops: up to 8 on /basic, 24 on /pro.
 
 If your app has a light and a dark appearance, add two color modes and name them Light and Dark. /basic includes 2 custom color modes. The names matter: the export puts each mode's name in front of every constant.
 

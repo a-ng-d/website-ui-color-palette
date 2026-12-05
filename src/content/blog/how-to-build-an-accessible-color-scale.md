@@ -21,7 +21,7 @@ faq:
   - question: How many stops should an accessible color scale have?
     answer: There is no required number. Popular scales use 11 stops from 50 to 950, like Tailwind, or 13 from 0 to 100, like Material 3. What matters is that every color uses the same stops, and that the contrast steps between stops are even enough to give simple pairing rules.
   - question: Can UI Color Palette build a scale from contrast ratios?
-    answer: Yes, on every plan. Switch the scale from Lightness to Contrast ratio and type the ratio each stop must reach against the light or dark foreground color, from 1 to 21. Every shade then shows its WCAG 2.1 ratio and APCA score.
+    answer: Yes, on every plan. In the Contrast ratio section of the Scale panel, type the ratio each stop must reach against the light or dark foreground color, from 1 to 21. The shade comes closest to the target in HSLuv, a /pro color space; in the others, read the WCAG 2.1 ratio and APCA score every shade shows.
 ---
 
 An accessible color scale gives every stop a contrast target instead of a lightness value, spaced so that a fixed distance between two stops guarantees a ratio, such as 4.5:1 for body text. Check every hue against those targets in light and dark mode, with WCAG 2 first and APCA second, then write down the allowed pairs.
@@ -126,15 +126,15 @@ A scale is accessible when people use it the right way, so publish the pairs, no
 
 UI Color Palette applies one scale to all your source colors and scores every shade, in its Figma, Penpot, Sketch and Framer plugins.
 
-- **Start from a preset** — Tailwind (11 stops, 50 to 950) and Material 3 (13 stops, 0 to 100) are on every plan, the other named presets on /pro. A preset keeps its own stops: you can't add or remove any. A `Custom` set takes up to 6 stops on /basic and 24 on /pro.
-- **Type targets, not lightness** — switch the scale from `Lightness` to `Contrast ratio` and enter each stop's ratio against the light or dark foreground color, from 1 to 21. The stop's lightness is recomputed to meet it, other stops may shift to keep the scale in order, and both views edit the same scale. The docs note that this mode works very well with HSLuv, a /pro color space.
+- **Start from a preset** — Tailwind (11 stops, 50 to 950) and Material 3 (13 stops, 0 to 100) are on every plan, the other named presets on /pro. A preset keeps its own stops: you can't add or remove any. A `Custom` set takes up to 8 stops on /basic and 24 on /pro.
+- **Type targets, not lightness** — the Scale panel shows a `Contrast ratio` section under `Lightness`: enter each stop's ratio against the light or dark foreground color, from 1 to 21. The stop's lightness is recomputed for it, other stops may shift to keep the scale in order, and both sections edit the same scale. HSLuv, a /pro color space, comes closest to the targets: in our test, 5.5 on stop 600 gave 5.55:1. In OKLCH, the default, the shade can end far from the target, so read its ratio.
 - **Set each color mode** — a color mode has its own lightness scale, its own light and dark foreground colors, and its own palette background, so your dark mode gets its own targets. /basic includes 2 color modes.
 - **Read every shade** — each shade shows its WCAG 2.1 ratio and APCA score against both foreground colors; hover a ratio to see its A, AA or AAA grade.
 - **Catch the weak hue on /pro** — the score interval shows the gap between the lowest and highest score at a stop, across your colors, which is step 5 at a glance. Pass and fail filters and the contrast report add the details.
 
 ![Scale panel with the Tailwind preset: the Lightness slider, and the Contrast ratio section where the knob of stop 600 is open on a typed target of 5.5](../../assets/blog/how-to-build-an-accessible-color-scale/contrast-ratio-targets.png)
 
-<!-- TODO(asset): Screen Studio clip, 15–20 s, no audio. 1) Open the Scale panel with the Tailwind preset, 2) toggle from `Lightness` to `Contrast ratio`, 3) type 5.55 on stop 600 and watch the shades update in the Preview, 4) hover the WCAG ratio of a 600 shade to show its AA grade. Zoom on the ratio field, then on the tooltip. File: public/videos/accessible-color-scale-contrast-targets.mp4. Caption link: "Set a target contrast ratio on a stop and read its WCAG grade in UI Color Palette". -->
+[Set a target contrast ratio on a stop and read its WCAG grade in UI Color Palette](/videos/accessible-color-scale-contrast-targets.mp4)
 
 ![Preview of a red, a blue, a yellow and a green on the Tailwind scale from 950 to 50, with the WCAG 2.1 ratio on each shade and a WCAG 2.1 interval row at the bottom, the gap between the lowest and highest ratio of each stop](../../assets/blog/how-to-build-an-accessible-color-scale/interval-and-filters.png)
 

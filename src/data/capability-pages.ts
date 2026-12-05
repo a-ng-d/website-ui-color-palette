@@ -465,7 +465,7 @@ export const contrastPage: CapabilityPage = {
       },
       {
         title: 'Set a target ratio',
-        text: 'Switch the scale from lightness to contrast ratio and type the ratio each stop must reach, from 1 to 21. The lightness is recomputed to meet it.',
+        text: 'In the Contrast ratio section of the Scale panel, type the ratio each stop must reach, from 1 to 21. The lightness is recomputed for it, and the shade comes closest to the target in HSLuv.',
       },
       {
         title: 'Check the details',
@@ -559,7 +559,7 @@ export const contrastPage: CapabilityPage = {
       },
       {
         question: 'Can I build a palette from target contrast ratios?',
-        answer: `Yes, on every plan. Switch the scale to contrast ratio, type the ratio each stop must reach, and UI Color Palette recomputes its lightness; it works well with the ${htmlLink('/glossary/hsluv', 'HSLuv')} color space, on /pro. For a web and code tool built around target ratios, see ${htmlLink('/compare/ui-color-palette-vs-leonardo', 'UI Color Palette vs Adobe Leonardo')}.`,
+        answer: `Yes, on every plan. In the Contrast ratio section of the Scale panel, type the ratio each stop must reach, and UI Color Palette recomputes its lightness; it works well with the ${htmlLink('/glossary/hsluv', 'HSLuv')} color space, on /pro. For a web and code tool built around target ratios, see ${htmlLink('/compare/ui-color-palette-vs-leonardo', 'UI Color Palette vs Adobe Leonardo')}.`,
         article: {
           lead: 'Step by step',
           post: 'how-to-build-an-accessible-color-scale',
@@ -647,7 +647,7 @@ export const generatorPage: CapabilityPage = {
       },
       {
         title: 'Tune the stops',
-        text: 'Slide the lightness of each stop, or switch to contrast ratio and type the ratio each stop must reach, from 1 to 21. A distribution easing spreads the stops across the range.',
+        text: 'Slide the lightness of each stop, or type the ratio each stop must reach in the Contrast ratio section, from 1 to 21. A distribution easing spreads the stops across the range.',
       },
       {
         title: 'Use the palette',
@@ -716,7 +716,7 @@ export const generatorPage: CapabilityPage = {
           label: 'The other named presets (Radix, Spectrum, Carbon, Polaris…)',
           values: [false, true],
         },
-        { label: 'Stops in a Custom set', values: ['Up to 6', 'Up to 24'] },
+        { label: 'Stops in a Custom set', values: ['Up to 8', 'Up to 24'] },
         {
           label: 'Lightness and target contrast ratio per stop',
           values: [true, true],
@@ -748,7 +748,7 @@ export const generatorPage: CapabilityPage = {
       },
       {
         question: 'Can I generate a palette from contrast ratios?',
-        answer: `Yes, on every plan. Switch the scale from lightness to contrast ratio and type the ratio each stop must reach, from 1 to 21; the lightness is recomputed to meet it (see ${htmlLink('/capabilities/wcag-apca-contrast', 'WCAG & APCA contrast')}).`,
+        answer: `Yes, on every plan. In the Contrast ratio section of the Scale panel, type the ratio each stop must reach, from 1 to 21; the lightness is recomputed for it, and the shade comes closest to the target in HSLuv, on /pro (see ${htmlLink('/capabilities/wcag-apca-contrast', 'WCAG & APCA contrast')}).`,
       },
       {
         question: 'How do I manage several color palettes in Figma?',
@@ -757,7 +757,7 @@ export const generatorPage: CapabilityPage = {
       {
         question: 'Is the color palette generator free?',
         answer:
-          'Yes, on the /basic plan: one palette per page or document, up to 5 source colors and 2 color modes, the Material 3 and Tailwind presets, Custom sets of up to 6 stops, sync with your design tool and the CSS export. /pro lifts the caps and adds the other presets, hue and chroma shifts, and the other code formats (Framer exports a narrower set).',
+          'Yes, on the /basic plan: one palette per page or document, up to 5 source colors and 2 color modes, the Material 3 and Tailwind presets, Custom sets of up to 8 stops, sync with your design tool and the CSS export. /pro lifts the caps and adds the other presets, hue and chroma shifts, and the other code formats (Framer exports a narrower set).',
       },
     ],
   },
@@ -845,13 +845,13 @@ export const tailwindPage: CapabilityPage = {
       id: 'tailwind-versions',
       title: 'Tailwind v4 and v3 exports, side by side',
       intro:
-        'Both exports carry every shade of every source color, in hex. Here is the start of a Tailwind v4 export for one blue color:',
-      code: '@import "tailwindcss";\n\n@theme {\n  --color-*: initial;\n\n  /* Blue */\n  --color-blue-source: #2563eb;\n  --color-blue-950: #02004b;\n  --color-blue-900: #000070;\n  --color-blue-800: #001a92;\n  --color-blue-700: #0034b3;\n  --color-blue-600: #134ed1;\n  /* 500 to 50 follow */\n}',
+        'Both exports carry every shade of every source color: oklch() values by default in Tailwind v4 (hex as an option), hex in Tailwind v3. Here is the start of a Tailwind v4 export for one blue color:',
+      code: '@import "tailwindcss";\n\n@theme {\n  --color-*: initial;\n\n  /* Blue */\n  --color-blue-source: oklch(54% 0.215 262);\n  --color-blue-950: oklch(18% 0.128 265);\n  --color-blue-900: oklch(24% 0.171 264);\n  --color-blue-800: oklch(32% 0.191 264);\n  --color-blue-700: oklch(40% 0.205 263);\n  --color-blue-600: oklch(47% 0.210 262);\n  /* 500 to 50 follow */\n}',
       caption: 'Tailwind v4 and Tailwind v3 exports compared',
       rowHeader: 'Export',
       columns: ['Tailwind v4', 'Tailwind v3'],
       rows: [
-        { label: 'File', values: ['tailwind.theme.css', 'tailwind.config.js'] },
+        { label: 'File', values: ['<palette>.tailwind.css', '<palette>.tailwind.config.js'] },
         {
           label: 'Format',
           values: ['CSS variables in an @theme block', 'A theme.colors object'],
@@ -875,13 +875,13 @@ export const tailwindPage: CapabilityPage = {
           ],
         },
       ],
-      note: 'Want oklch() values instead of hex? The CSS export writes oklch(), and it is free.',
+      note: 'Not on /pro? The free CSS export writes the same oklch() values.',
     },
     {
       id: 'oklch',
       title: 'Tailwind v4 with OKLCH colors',
       intro:
-        'Tailwind v4 defines its own palette in OKLCH. UI Color Palette computes your scales in OKLCH by default; the Tailwind file writes them in hex, and the free CSS export writes oklch() values. To use those in Tailwind v4, paste them into your @theme block as --color-blue-500 and so on. Here is the start of a CSS export in OKLCH:',
+        'Tailwind v4 defines its own palette in OKLCH. UI Color Palette computes your scales in OKLCH by default, and the Tailwind v4 file writes them as oklch() values. The free CSS export writes the same oklch() values: paste them into your @theme block as --color-blue-500 and so on. Here is the start of a CSS export in OKLCH:',
       code: ':root {\n  /* Blue */\n  --blue-50: oklch(92% 0.060 215);\n  --blue-100: oklch(84% 0.086 239);\n  --blue-200: oklch(77% 0.120 252);\n  --blue-300: oklch(70% 0.158 258);\n  --blue-400: oklch(63% 0.196 262);\n  --blue-500: oklch(55% 0.212 262);\n  /* 600 to 950 follow */\n}',
       caption: 'Where OKLCH appears, from the scale to the code',
       rowHeader: 'Step',
@@ -891,7 +891,7 @@ export const tailwindPage: CapabilityPage = {
           label: 'Scale computation',
           values: ['OKLCH, by default', 'Stops 50 to 950'],
         },
-        { label: 'Tailwind v4 export', values: ['Hex', '--color-blue-500'] },
+        { label: 'Tailwind v4 export', values: ['oklch() by default, hex option', '--color-blue-500'] },
         {
           label: 'CSS export (free)',
           values: ['oklch(), rgb(), hex and more', '--blue-500'],
@@ -936,7 +936,7 @@ export const tailwindPage: CapabilityPage = {
       {
         question:
           'Does Tailwind v4 use OKLCH colors, and can I export oklch() values?',
-        answer: `Yes: Tailwind v4’s default palette is defined in OKLCH. UI Color Palette computes your scales in ${htmlLink('/glossary/oklch', 'OKLCH')} too, by default. The Tailwind export writes hex values; the free CSS export writes oklch() values you can paste into an @theme block as --color-* variables.`,
+        answer: `Yes: Tailwind v4’s default palette is defined in OKLCH. UI Color Palette computes your scales in ${htmlLink('/glossary/oklch', 'OKLCH')} too, by default. The Tailwind v4 export writes oklch() by default (hex as an option) and the Tailwind v3 export writes hex; the free CSS export writes the same oklch() values you can paste into an @theme block as --color-* variables.`,
       },
       {
         question: 'Can I export a Tailwind config from Figma?',
@@ -2191,7 +2191,7 @@ export const presetsPage: CapabilityPage = {
       },
       {
         title: 'Or make your own',
-        text: 'Choose a Custom set named 1–10, 10–100 or 100–1000, and add or remove stops: up to 6 on /basic, 24 on /pro.',
+        text: 'Choose a Custom set named 1–10, 10–100 or 100–1000, and add or remove stops: up to 8 on /basic, 24 on /pro.',
       },
     ],
   },
@@ -2263,15 +2263,15 @@ export const presetsPage: CapabilityPage = {
       rows: [
         {
           label: '1–10',
-          values: ['1, 2, 3…', 'Up to 6 on /basic, 24 on /pro'],
+          values: ['1, 2, 3…', 'Up to 8 on /basic, 24 on /pro'],
         },
         {
           label: '10–100',
-          values: ['10, 20, 30…', 'Up to 6 on /basic, 24 on /pro'],
+          values: ['10, 20, 30…', 'Up to 8 on /basic, 24 on /pro'],
         },
         {
           label: '100–1000',
-          values: ['100, 200, 300…', 'Up to 6 on /basic, 24 on /pro'],
+          values: ['100, 200, 300…', 'Up to 8 on /basic, 24 on /pro'],
         },
       ],
     },
@@ -2290,7 +2290,7 @@ export const presetsPage: CapabilityPage = {
       },
       {
         question: 'Which design system presets are free?',
-        answer: `Material 3 and Tailwind, plus the 3 Custom sets with up to 6 stops. The other 14 presets, from Radix to Fluent, are on /pro (see ${htmlLink('/pricing', 'pricing')}).`,
+        answer: `Material 3 and Tailwind, plus the 3 Custom sets with up to 8 stops. The other 14 presets, from Radix to Fluent, are on /pro (see ${htmlLink('/pricing', 'pricing')}).`,
       },
       {
         question: 'Does UI Color Palette have a 12-step scale like Radix?',
@@ -2303,7 +2303,7 @@ export const presetsPage: CapabilityPage = {
       },
       {
         question: 'Can I add or remove stops in a preset?',
-        answer: `Only in a Custom set: click the range to add a stop, select one and press Backspace to remove it, up to 6 stops on /basic and 24 on /pro (see ${htmlLink('/glossary/color-scale', 'What is a color scale?')}).`,
+        answer: `Only in a Custom set: click the range to add a stop, select one and press Backspace to remove it, up to 8 stops on /basic and 24 on /pro (see ${htmlLink('/glossary/color-scale', 'What is a color scale?')}).`,
       },
       {
         question: 'What are the Atlassian and Adobe Spectrum color scales?',

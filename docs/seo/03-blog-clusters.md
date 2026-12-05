@@ -105,8 +105,8 @@ Candidates for wave 2:
 | 10 | `material-3-vs-tailwind-vs-spectrum-color-scales` (pubDate 2026-12-08) | Reviewed (SEO + facts), revised; cover, diagram and screenshot done | None |
 | 12 | `swiftui-and-jetpack-compose-color-palette` (pubDate 2026-12-11) | Reviewed (SEO + facts), revised; cover, diagram and screenshot done | None |
 | 13 | `sync-a-color-palette-to-penpot-design-tokens` (pubDate 2026-12-15) | Reviewed (SEO + facts), revised; cover and diagram done | Penpot clip, by hand → [phase 3 bis](03b-blog-media.md) |
-| 14 | `ai-color-palette-generator-from-a-prompt` (pubDate 2026-12-18) | Reviewed (SEO + facts), revised; cover and diagram done | Screen Studio clip → [phase 3 bis](03b-blog-media.md) |
-| 15 | `color-palette-from-image` (pubDate 2026-12-22) | Reviewed (SEO + facts), revised; cover, diagram and screenshot done | Screen Studio clip → [phase 3 bis](03b-blog-media.md) |
+| 14 | `ai-color-palette-generator-from-a-prompt` (pubDate 2026-12-18) | Reviewed (SEO + facts), revised; cover and diagram done; clip done (2026-12-05) | — |
+| 15 | `color-palette-from-image` (pubDate 2026-12-22) | Reviewed (SEO + facts), revised; cover, diagram, screenshot and clip done (2026-12-05) | — |
 
 ## See also
 

@@ -113,7 +113,7 @@ UI Color Palette simulates the 8 types of color vision deficiency on your palett
 - **Start free, go further on /pro** — protanomaly is part of the free /basic plan. The other 7 simulations, including deuteranopia and tritanopia, need /pro, as do the pass/fail filters and the contrast report.
 - **Run the grayscale check in place** — on /pro, the achromatopsia simulation shows the palette in lightness only.
 
-<!-- TODO(asset): Screen Studio clip, 15–25 s, MP4 1080p, file public/videos/designing-for-color-blindness-vision-simulation.mp4, caption "Set a deuteranopia simulation on a color mode and watch the shades and contrast scores update". Shot list: in the Figma plugin, open a palette with a red and a green source color; open Color modes; add a color mode and rename it "Light – deuteranopia"; open its parameters and pick Deuteranopia as vision simulation; zoom on the red and green shades as they change and on their WCAG 2.1 and APCA scores (the plugin's own simulation model gives different colors from the Machado example in the article, so don't caption specific tones); switch back to the default mode to compare. -->
+[Set a deuteranopia simulation on a color mode and watch the shades and contrast scores update](/videos/designing-for-color-blindness-vision-simulation.mp4)
 
 ## Next steps
 

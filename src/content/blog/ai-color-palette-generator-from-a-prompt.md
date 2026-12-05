@@ -75,16 +75,16 @@ The AI gets your prompt and no other context from your file, so the prompt is th
 
 The plugin's own placeholder gives two good shapes to copy: "Modern tech startup with vibrant energy" and "Calm meditation app with earth tones".
 
-<!-- TODO(asset): Screen Studio clip, 20–25 s, no audio, plugin in light mode. 1) Open AI Colors in the Colors combinator, 2) click the Documentation preset and zoom on the prompt field as it fills with "Technical documentation with clear hierarchy", 3) edit the prompt to "API documentation with clear hierarchy and calm blue links", 4) press Cmd+Enter, 5) zoom on the five generated colors and their role names, 6) create the palette and show it opening with its shades. File: public/videos/ai-color-palette-generator-presets.mp4. Caption link: "Pick a preset prompt, edit it and generate a five-color palette with AI in UI Color Palette". Insert as a link line here. -->
+[Pick a preset prompt, edit it and generate a five-color palette with AI in UI Color Palette](/videos/ai-color-palette-generator-presets.mp4)
 
 ## What should you check after generating?
 
 The AI picks the source colors; how accessible they are depends on the scale and on the pairs you use. Run through these checks once the palette is open:
 
-- **Choose the scale** — Tailwind (11 stops, 50 to 950) and Material 3 (13 stops, 0 to 100) are free with their fixed stops, the other named presets need /pro, and a `Custom` set takes up to 6 stops on /basic and 24 on /pro. Our [comparison of Material 3, Tailwind and Spectrum scales](/blog/material-3-vs-tailwind-vs-spectrum-color-scales) helps you choose.
+- **Choose the scale** — Tailwind (11 stops, 50 to 950) and Material 3 (13 stops, 0 to 100) are free with their fixed stops, the other named presets need /pro, and a `Custom` set takes up to 8 stops on /basic and 24 on /pro. Our [comparison of Material 3, Tailwind and Spectrum scales](/blog/material-3-vs-tailwind-vs-spectrum-color-scales) helps you choose.
 - **Read every shade's score** — each shade shows its WCAG 2.1 ratio and APCA score against the light and dark foreground colors; hover a ratio to see its A, AA or AAA grade. Body text needs 4.5:1 at level AA ([Understanding SC 1.4.3](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html)). Look first at the warning color: yellows and ambers reach 4.5:1 on white only in their darkest shades.
 - **Don't confuse the two "text" colors** — the generated `Text` color is a source color with its own scale. Scores are measured against the light and dark foreground colors of the color mode, which you can change in its settings.
-- **Set contrast targets if a row falls short** — switch the scale to contrast ratios and give each stop the ratio it must reach, as in [how to build an accessible color scale](/blog/how-to-build-an-accessible-color-scale).
+- **Set contrast targets if a row falls short** — give each stop the ratio it must reach in the `Contrast ratio` section of the Scale panel, as in [how to build an accessible color scale](/blog/how-to-build-an-accessible-color-scale).
 - **Check success against alert** — a green and a red at the same lightness are the pair most likely to merge for color-blind users. The protanomaly simulation is free, the other simulations need /pro; our [color blindness checklist](/blog/designing-for-color-blindness-ui-checklist) covers the fixes.
 - **Add your color modes** — light and dark each get their own scale and foreground colors; /basic includes 2 color modes.
 - **Fix any color by hand** — rename a source color or change its hex in the color list; the AI result is a draft, not a lock.

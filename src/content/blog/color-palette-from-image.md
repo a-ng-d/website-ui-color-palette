@@ -87,7 +87,7 @@ The extraction starts from random seeds, so two runs on the same image can diffe
 
 ### 3 · Create the palette and pick a scale
 
-Create the palette from these colors: it opens right away, with a scale for each color. Then choose the stops. Tailwind (11 stops, 50 to 950) and Material 3 (13 stops, 0 to 100) are free and keep their own fixed stops; a `Custom` set takes up to 6 stops on /basic and 24 on /pro.
+Create the palette from these colors: it opens right away, with a scale for each color. Then choose the stops. Tailwind (11 stops, 50 to 950) and Material 3 (13 stops, 0 to 100) are free and keep their own fixed stops; a `Custom` set takes up to 8 stops on /basic and 24 on /pro.
 
 ### 4 · Reassign the source colors
 
@@ -97,7 +97,7 @@ In `Source colors`, rename each color after its role and type the new hex codes 
 
 Every shade shows its WCAG 2.1 ratio and APCA score against the light and dark foreground colors; hover a ratio to see its A, AA or AAA grade. For each role, find the first stop that reaches 4.5:1 for body text and 3:1 for borders and icons, the [WCAG minimums](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html). Then set up your color modes: /basic includes 2, such as light and dark, each with its own scale and foreground colors.
 
-<!-- TODO(asset): Screen Studio clip, 20–25 s, no audio, Figma, light mode. 1) Open the Colors combinator and click Image palette, 2) drop the beach PNG on the dropzone, 3) zoom on the 5 dominant colors and the preview, 4) create the palette and land in the open palette, 5) in Source colors, rename the sea color "Primary" and type #2C859E, 6) hover the WCAG ratio of a primary shade to show its AA grade. File: public/videos/color-palette-from-image.mp4 (H.264, 1080p, 30 fps, under 8 MB). Then add on its own line: [Turn a PNG into a palette with Image palette in UI Color Palette](/videos/color-palette-from-image.mp4) -->
+[Turn a PNG into a palette with Image palette in UI Color Palette](/videos/color-palette-from-image.mp4)
 
 ## Can you build a palette from a moodboard?
 

@@ -127,7 +127,7 @@ UI Color Palette scores every shade of your palette with the WCAG 2.1 ratio and 
 
 - **Score shades against your real label colors** — set the light and dark foreground colors of each color mode to your label colors instead of the default white `#FFF` and black `#000`. Each shade shows its WCAG 2.1 ratio and APCA score against both, on the free /basic plan; hover a ratio to see its A, AA or AAA grade.
 - **Read borders and icons with the same number** — the WCAG ratio ignores which color is in front, so when a foreground color matches your page background, a shade's ratio is its contrast as a border or icon on that page. Look for 3:1.
-- **Build stops from targets** — switch the scale from `Lightness` to `Contrast ratio` and type the ratio a stop must reach against the light or dark foreground color, from 1 to 21, such as 4.5 for fills behind labels and 3 for borders. The lightness is recomputed to meet it, on every plan.
+- **Build stops from targets** — in the `Contrast ratio` section of the Scale panel, type the ratio a stop must reach against the light or dark foreground color, from 1 to 21, such as 4.5 for fills behind labels and 3 for borders. The lightness is recomputed for it, on every plan; the shade comes closest to the target in HSLuv (/pro), so in any color space read the ratio shown on the shade.
 - **Check the edge cases on /pro** — filter the shades that pass or fail WCAG or APCA, separately for the light and dark foreground color, and open a shade's contrast report to try a sample label at your font weight: WCAG grade (A, AA or AAA), APCA score, readability score and minimum font size.
 
 ## Next steps

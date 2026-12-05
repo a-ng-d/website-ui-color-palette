@@ -2,42 +2,41 @@
 
 - **Status**: Accepted (deferred on 2026-11-04; resumed on 2026-12-02 in [06-next-cycle.md](06-next-cycle.md), workstream A)
 - **Package(s) concerned**: `website-ui-color-palette` (`src/content/blog/`, `public/videos/`, `.claude/agents/`, `scripts/capture/`)
-- **Related spec**: [03-blog-clusters.md](03-blog-clusters.md), skills `ui-color-palette-blog-writing` and `screenstudio-macos-automation`
+- **Related spec**: [03-blog-clusters.md](03-blog-clusters.md), skills `ui-color-palette-blog-writing` and `ui-color-palette-blog-video`
 
 ## Problem
 
 The 15 articles of wave 1 are written, reviewed and scheduled until 2026-12-22, with their covers, diagrams and most screenshots. What is still open are **Screen Studio clips** and two captures that cannot be taken in the web app. Every open item is a `<!-- TODO(asset): … -->` comment in the article, which is stripped from the page and from `llms-full.txt`, so nothing is broken: the articles stand without them.
 
-One clip is done and a model for the others: `lch-vs-oklch-for-design-systems` (hosted in `public/videos/`).
+Three clips are done and hosted in `public/videos/`: `lch-vs-oklch-for-design-systems` (by hand, 2026-11-04), then `ai-color-palette-generator-from-a-prompt` and `color-palette-from-image` (2026-12-05, the first ones recorded, edited and exported by an agent through Screen Studio's MCP).
 
 ## Remaining items
 
 | Article | Item | Web app? | Notes |
 | --- | --- | --- | --- |
-| `how-to-build-an-accessible-color-scale` (#2) | Clip, 15–20 s: type a target ratio in the Contrast ratio section | Yes | The app has no Lightness / Contrast ratio switch: both sections are shown, a typed value is rounded to 0.1. Rewrite the TODO from the app |
-| `designing-for-color-blindness-ui-checklist` (#4) | Clip, 15–25 s: add a color mode, set a deuteranopia simulation | Yes (/pro license) | The simulation is set in Settings (active mode) or in the mode's parameters, never in Preview |
-| `perceptual-lightness-explained` (#7) | Clip, 10–15 s: set stop 50, switch OKLCH to LCH, hover the ratio | Yes | |
-| `tailwind-v4-oklch-palette-from-figma` (#11) | Clip, 15–20 s: Tailwind preset, Export, `@theme` block, copy | Yes | Simplest one. The file is hex today; see the OKLCH option in the engine changelog |
-| `ai-color-palette-generator-from-a-prompt` (#14) | Clip, 20–25 s: pick a preset, edit the prompt, generate, create the palette | Yes | The preset hover preview is not wired in the code: the TODO must not show it |
-| `color-palette-from-image` (#15) | Clip, 20–25 s: drop the beach PNG, read the 5 colors, create the palette | Yes | Test PNG to recreate (sky, sea, sand, dark rock, a coral block, no people) |
-| `sync-a-color-palette-to-penpot-design-tokens` (#13) | Clip, 10–15 s in Penpot | No | Needs Penpot and its plugin: by hand |
-| `primitive-vs-semantic-color-tokens` (#8) | Still, Claude desktop, `/ui-color-palette:build-color-system` | No | By hand |
+| ~~`how-to-build-an-accessible-color-scale` (#2)~~ | Done 2026-12-05: `public/videos/accessible-color-scale-contrast-targets.mp4`, 13 s | Yes (/pro, HSLuv) | Recorded in **HSLuv**: there a typed target is met (5.5 on stop 600 → 5.55:1 and 3.78:1, the article's table); in OKLCH it is not (5.5 → 8.15:1) |
+| ~~`designing-for-color-blindness-ui-checklist` (#4)~~ | Done 2026-12-05: `public/videos/designing-for-color-blindness-vision-simulation.mp4`, 24 s | Yes (/pro) | Web app, not the plugin; a `Light` mode is made in the setup to compare; wide shot (no zoom) on the simulated shades |
+| ~~`perceptual-lightness-explained` (#7)~~ | Done 2026-12-05: `public/videos/perceptual-lightness-explained-stop-50.mp4`, 12 s | Yes | Stop 40 set to 50; gray 4.48:1, blue 4.47, yellow 4.46 in LCH, as the article says; loupe on the grade |
+| ~~`tailwind-v4-oklch-palette-from-figma` (#11)~~ | Done 2026-12-05: `public/videos/tailwind-v4-oklch-palette-from-figma-export.mp4`, 18 s | Yes | The file is **OKLCH by default** now (spec `export.md`, 2026-11-05): the article's "values are hex" lines are stale, see below |
+| ~~`ai-color-palette-generator-from-a-prompt` (#14)~~ | Done 2026-12-05: `public/videos/ai-color-palette-generator-presets.mp4`, 25 s | Yes | Web app, not the plugin; the ~25 s generation is cut at the edit |
+| ~~`color-palette-from-image` (#15)~~ | Done 2026-12-05: `public/videos/color-palette-from-image.mp4`, 23 s | Yes | The PNG is opened with *click to browse* (a real file drag cannot be scripted); loupe on the AA grade |
+| `sync-a-color-palette-to-penpot-design-tokens` (#13) | Clip, 10–15 s in Penpot | No | **Not planned** (product owner, 2026-12-05): the article stands without it; the `TODO(asset)` stays as the shot list |
+| `primitive-vs-semantic-color-tokens` (#8) | Still, Claude desktop, `/ui-color-palette:build-color-system` | No | **Not planned** (product owner, 2026-12-05) |
 
 Not planned unless the product owner asks: clips for #1, #3 and #5, which have no `TODO(asset)` left in their files.
 
 ## Method
 
 - **Screenshots** (when a new one is needed): agent `blog-screenshots`.
-- **Clips**: agent `blog-videos`, on top of the `screenstudio-macos-automation` skill. A real Chromium window and the real cursor, driven by `scripts/capture/`. The agent takes over the screen and the mouse for about a minute per clip.
-- **Rules of a recording**: UICP preset applied; start the recording, wait 5 s, play, wait 5 s, stop; project named `uicp-blog-<article-slug>-<n>`.
-- **From the Screen Studio project to the article**: the user applies the preset, trims, clicks *Share link* and gives the link. `scripts/capture/fetch-share.mjs` downloads the video into `public/videos/<slug>-<what>.mp4` (a share page cannot be framed and its mp4 link expires after 2 hours); the caption-link line replaces the `TODO(asset)` comment.
+- **Clips**: agent `blog-videos`, on the skill `ui-color-palette-blog-video`. A real Chromium window and the real cursor, driven by `scripts/capture/`; Screen Studio records, edits and exports through its MCP server (`mcp__screen-studio__*`). The agent takes over the screen and the mouse for about a minute per clip.
+- **House style**: fast rhythm (15–25 s, speed 1.3 at the edit, waits cut), Screen Studio's auto zooms that follow the cursor, a manual zoom to insist on a result, a loupe on tiny content (ratio, grade, hex); UICP preset; project named `uicp-blog-<article-slug>-<n>`.
+- **From the take to the article**, without the user: trim, speed, zooms, check frames (`playback_capture_frame`), `project_export` to `public/videos/<slug>-<what>.mp4` (H.264, 1080p, 30 fps, ~2 MB), caption-link line in place of the `TODO(asset)` comment, build. `fetch-share.mjs` stays as a fallback for a clip edited by hand.
 
 ## Prerequisites
 
-- Reload Claude Code so that `blog-screenshots` and `blog-videos` are available (agents are read at startup).
-- Accessibility permission granted to the host app, a freshly relaunched Screen Studio, the machine left alone during each clip.
-- Decide how the UICP preset is applied: default preset of Screen Studio, or by hand in the editor after each clip.
-- Decide whether the /pro test session may be kept in `~/.config/uicp-capture/session.json` (outside the repo), or whether the test license is asked at each run.
+- Screen Studio 4.2+ with its MCP server declared in Claude Code (`screen-studio`, `http://127.0.0.1:38240/mcp`); reload Claude Code after adding it or after changing an agent (both are read at startup).
+- Accessibility permission granted to the host app, the machine left alone during each clip.
+- The /pro test session is kept in `~/.config/uicp-capture/session.json` (outside the repo, mode 600; activated 2026-12-04).
 - Rewrite each clip's `TODO(asset)` from the app (labels, no preset hover, no view switch), once the app's own gating gaps are settled.
 
 ## Suggested order
@@ -46,11 +45,11 @@ By publication date first, so that the December articles ship with their clip:
 
 | Order | Article | Deadline |
 | --- | --- | --- |
-| 1 | #13 Penpot, by hand | before 2026-12-15 |
-| 2 | #14 AI from a prompt | before 2026-12-18 |
-| 3 | #15 Image | before 2026-12-22 |
-| 4 | #11, #7, #2, #4 (web app, already live) | retrofit, by 2027-01-04 |
-| 5 | #8 Claude desktop, by hand | retrofit |
+| ~~1~~ | ~~#13 Penpot, by hand~~ | not planned |
+| ~~2~~ | ~~#14 AI from a prompt~~ | done 2026-12-05 |
+| ~~3~~ | ~~#15 Image~~ | done 2026-12-05 |
+| ~~4~~ | ~~#11, #7, #2, #4~~ | done 2026-12-05 |
+| ~~5~~ | ~~#8 Claude desktop, by hand~~ | not planned |
 | Optional | #1 and #3, the two top-traffic articles (10 and 8 clicks in November) | product-owner decision |
 
 Wave 2 does not add to this list: its media ships with each article (see [03c-blog-wave-2.md](03c-blog-wave-2.md)).
@@ -63,7 +62,7 @@ Wave 2 does not add to this list: its media ships with each article (see [03c-bl
 
 ## Out of scope
 
-- Editing, exporting or publishing Screen Studio projects automatically (not validated).
+- Publishing clips outside the site (share links, YouTube).
 - Penpot and Claude desktop captures by an agent.
 - New articles.
 
@@ -72,6 +71,7 @@ Wave 2 does not add to this list: its media ships with each article (see [03c-bl
 - [03-blog-clusters.md](03-blog-clusters.md)
 - `scripts/capture/README.md`
 - `.claude/agents/blog-screenshots.md`, `.claude/agents/blog-videos.md`
+- `.claude/skills/ui-color-palette-blog-video/SKILL.md`
 
 ## History
 
@@ -79,3 +79,6 @@ Wave 2 does not add to this list: its media ships with each article (see [03c-bl
 | ---- | ------ |
 | 2026-11-04 | Created: capture agents and toolkit written, one clip done (`lch-vs-oklch-for-design-systems`), the rest deferred |
 | 2026-12-02 | Resumed: order set by publication date, optional clips for #1 and #3 put to the product owner |
+| 2026-12-05 | Screen Studio's MCP validated for recording, editing and export: `blog-videos` now makes a clip end to end (skill `ui-color-palette-blog-video` replaces `screenstudio-macos-automation`); #14 and #15 done |
+| 2026-12-05 | #11, #7 and #4 done by the same pipeline; #2 done in HSLuv (a typed contrast target is met there, not in OKLCH); #11 found the article's "hex" claims stale (Tailwind v4 export is OKLCH by default) |
+| 2026-12-05 | Clips found stale copy, fixed: Tailwind v4 file is OKLCH by default (article #11, capability page); no Lightness/Contrast ratio view switch, and a typed target is met in HSLuv only (6 articles, capability pages). #13 Penpot and #8 Claude desktop dropped by the product owner |

@@ -190,6 +190,11 @@ Media is half of the value of a guide. Plan it while outlining: **one visual per
 - If an asset doesn't exist yet, write the post with a clearly marked placeholder
   (`<!-- TODO(asset): Screen Studio clip — … -->`) and list the missing assets for the
   user with the exact shot list (what to click, in which order, expected result).
+- The placeholder is the brief of the `blog-videos` agent, which records, edits, exports and
+  embeds the clip (skill `ui-color-palette-blog-video`). So write it as a shot list of the
+  **web app** as it is: real labels, one task, 15–25 s, the file name
+  (`public/videos/<slug>-<what>.mp4`) and the caption. Name the moment to insist on (a
+  value, a grade): it gets a zoom or a loupe.
 
 ## 7. Front-matter template
 

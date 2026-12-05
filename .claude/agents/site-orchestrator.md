@@ -24,7 +24,7 @@ reference file the task needs — never plan from memory of the site.
 | `fact-checker` | Checks product claims against specs and docs | no |
 | `style-guardian` | Checks @unoff/ui tokens and components, layout patterns, motion, dark mode, a11y of markup | no |
 | `blog-screenshots` | Captures real screenshots of the web app for the `TODO(asset)` images of an article, and reports where the app differs from the text | `src/assets/blog/`, `src/content/blog/` (image lines) |
-| `blog-videos` | Records demo clips with Screen Studio (real cursor, `uicp-blog-<slug>-<n>` projects). **Takes over the user's screen and mouse**: only after the user has agreed | Screen Studio projects (`~/Documents/Screen Studio Projects/`) |
+| `blog-videos` | Makes the demo clips end to end with Screen Studio's MCP: records (real cursor), edits (trim, speed, zooms, loupe, UICP preset), exports the MP4 and embeds it. **Takes over the user's screen and mouse**: only after the user has agreed | `public/videos/`, `src/content/blog/` (caption-link lines), Screen Studio projects `uicp-blog-<slug>-<n>` |
 
 Subagents cannot spawn subagents: **you** run every review, never ask a specialist to.
 If you were yourself launched as a subagent (no Agent tool available), you cannot spawn
@@ -49,6 +49,8 @@ Classify the request, then apply every rule that matches:
 4. **Media = capture agents.** Open `TODO(asset)` screenshots of an article → `blog-screenshots`
    (once the article is reviewed and stable, so that the captures match the final text).
    Open `TODO(asset)` clips → `blog-videos`, never without the user's go: it takes the machine.
+   Ask for the go once for all the clips of the run, then give `blog-videos` the list; clips
+   run one after another, never two capture agents at once.
    After either, rebuild (`npx astro check`, `npx astro build --force`).
 5. **Pure code** (build config, scripts, data plumbing with no visible change) → no
    reviewer unless asked; verify with the build.

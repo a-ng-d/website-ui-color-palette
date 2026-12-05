@@ -112,13 +112,13 @@ A grayscale preview is a quick look, not a measurement. Filters that use luma we
 
 UI Color Palette builds every scale on the lightness of the palette's color space, in its Figma, Penpot, Sketch and Framer plugins.
 
-- **Each stop is a lightness** — in the `Lightness` view of the scale, a stop's value from 0 to 100 is the lightness of the color space: L* in LCH, L in OKLCH (a stop at 50 is 0.5), L in HSLuv.
+- **Each stop is a lightness** — in the `Lightness` section of the Scale panel, a stop's value from 0 to 100 is the lightness of the color space: L* in LCH, L in OKLCH (a stop at 50 is 0.5), L in HSLuv.
 - **Pick the color space** — OKLCH is the default (see [LCH vs OKLCH](/blog/lch-vs-oklch-for-design-systems) for the choice); LCH and HSL work on every plan; CIELAB, OKLab and HSLuv need /pro. Switching recomputes the shades and keeps your scale and source colors.
 - **Read every shade** — each shade shows its WCAG 2.1 ratio and APCA score against your light and dark foreground colors; hover a ratio to see its A, AA or AAA grade.
-- **Type contrast instead** — switch the scale to `Contrast ratio` and enter the ratio each stop must reach, from 1 to 21. The docs note this works very well with HSLuv, whose lightness is L*.
+- **Type contrast instead** — in the `Contrast ratio` section, under `Lightness`, enter the ratio each stop must reach, from 1 to 21. The shades come closest to the targets in HSLuv (/pro), whose lightness is L*; in other spaces, read the ratio each shade shows.
 - **Give dark mode its own stops** — each color mode has its own scale and foreground colors. /basic includes 2 custom color modes.
 - **Preview in grayscale on /pro** — pick `Achromatopsia` as the vision simulation in the settings, for the active color mode, or in a color mode's parameters. It shows the palette in gray with those luma weights, not luminance, so read the scores rather than the gray.
 
-<!-- TODO(asset): Screen Studio clip, 10–15 s, no audio. 1) Open a palette with a gray, a blue and a yellow source color, scale in `Lightness` view; 2) set one stop to 50 (zoom on the knob value); 3) open the palette settings and switch the color space from OKLCH to LCH (zoom on the dropdown); 4) hover the WCAG ratio of the gray shade at that stop to show its grade. Expected result: in LCH the gray shade at stop 50 is close to #777777 with about 4.48:1 against white, and the three shades at that stop show close ratios; check on the real palette before recording. File: public/videos/perceptual-lightness-explained-stop-50.mp4. Caption link: "Set a stop to lightness 50 and compare its shades in LCH in UI Color Palette". -->
+[Set a stop to lightness 50 and compare its shades in LCH in UI Color Palette](/videos/perceptual-lightness-explained-stop-50.mp4)
 
 [Compare every color space UI Color Palette supports →](/capabilities/oklch-lch-color-spaces)

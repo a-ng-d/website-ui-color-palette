@@ -1,6 +1,6 @@
 ---
 title: 'Generate a Tailwind v4 OKLCH palette from Figma'
-description: 'Build a Tailwind v4 OKLCH palette in Figma: stops 50 to 950, contrast scores, oklch() values to paste into @theme, or a ready v4 file in hex.'
+description: 'Build a Tailwind v4 OKLCH palette in Figma: stops 50 to 950, contrast scores, and a ready Tailwind v4 file with oklch() values for @theme.'
 cover: ../../assets/blog/tailwind-v4-oklch-palette-from-figma.png
 coverAlt: An 11-stop blue scale from 50 to 950 next to a Tailwind v4 @theme block where each stop is a --color-brand-* variable with its oklch() value
 author: Aurélien Grimaud
@@ -21,10 +21,10 @@ faq:
   - question: How do I move a Tailwind v3 color palette to Tailwind v4?
     answer: Each theme.colors entry becomes a CSS variable in @theme, so colors.brand.500 turns into --color-brand-500 and the utilities keep their names. UI Color Palette exports both versions, so you can export the same palette as Tailwind v4 instead of converting the file by hand.
   - question: Can I export P3 colors for Tailwind?
-    answer: No. The Tailwind v3 and v4 files write hex values. P3 is a color space option of the CSS export only, next to RGB, hex, HSL, LCH and OKLCH.
+    answer: No. The Tailwind v4 file writes oklch() values by default, or hex, and the Tailwind v3 file writes hex. P3 is a color space option of the CSS export only, next to OKLCH, LCH, RGB, hex and HSL.
 ---
 
-A Tailwind v4 OKLCH palette is a set of `--color-<name>-<stop>` variables declared in an `@theme` block, one per shade, with stops named 50 to 950 so utilities such as `bg-brand-600` work. In Figma, UI Color Palette computes the scale in OKLCH with its Tailwind preset and scores every shade; its free CSS export writes `oklch()` values you paste into `@theme`, and its /pro Tailwind v4 file writes the same shades in hex.
+A Tailwind v4 OKLCH palette is a set of `--color-<name>-<stop>` variables declared in an `@theme` block, one per shade, with stops named 50 to 950 so utilities such as `bg-brand-600` work. In Figma, UI Color Palette computes the scale in OKLCH with its Tailwind preset and scores every shade; its /pro Tailwind v4 file writes them as `oklch()` values in a ready `@theme` block, and its free CSS export gives the same values to paste in yourself.
 
 Here is what changed in Tailwind v4, how `@theme` handles custom colors, and the five steps from Figma to your CSS.
 
@@ -81,9 +81,9 @@ Name each color the way you want its classes to read. A color named Brand become
 
 In the scale, pick the Tailwind preset: 11 stops from 50 to 950, the same names as Tailwind's palette. It is free on every plan, like Material 3.
 
-A preset keeps its own stops, so you can't add or remove one. If you need a different set, a `Custom` scale takes up to 6 stops on /basic and 24 on /pro, but its names will no longer match Tailwind's.
+A preset keeps its own stops, so you can't add or remove one. If you need a different set, a `Custom` scale takes up to 8 stops on /basic and 24 on /pro, but its names will no longer match Tailwind's.
 
-<!-- TODO(asset): Screen Studio clip, 15–20 s, no audio, light mode. 1) A palette with one blue source color named Brand (#2563EB), color space OKLCH; 2) open the scale preset menu and pick "Tailwind, 50-950" (zoom on the menu); 3) the 11 shades appear; 4) switch to the Export tab, open the format menu and pick Tailwind → "Tailwind v4 (CSS)"; 5) the preview shows the @theme block; click Copy and show the "copied" confirmation. Expected result: preview starting with @import "tailwindcss"; and --color-*: initial;. Save as public/videos/tailwind-v4-oklch-palette-from-figma-export.mp4 (< 8 MB). Then add the caption link on its own line above this comment: [Pick the Tailwind preset and export a Tailwind v4 file with UI Color Palette in Figma](/videos/tailwind-v4-oklch-palette-from-figma-export.mp4) -->
+[Pick the Tailwind preset and export a Tailwind v4 file with UI Color Palette](/videos/tailwind-v4-oklch-palette-from-figma-export.mp4)
 
 ## 3 · Check the contrast before you export
 
@@ -101,7 +101,7 @@ To give each stop a contrast target instead of a lightness, follow [how to build
 
 ## 4 · Export the Tailwind v4 file (/pro)
 
-Open Export and choose Tailwind v4 (CSS). Copy the code or download `tailwind.theme.css`. Here is the full file for the Brand color above:
+Open Export and choose Tailwind v4 (CSS). Copy the code or download it (`brand.tailwind.css` for a palette named Brand). Here is the full file for the Brand color above:
 
 ```css
 @import "tailwindcss";
@@ -110,24 +110,24 @@ Open Export and choose Tailwind v4 (CSS). Copy the code or download `tailwind.th
   --color-*: initial;
 
   /* Brand */
-  --color-brand-source: #2563eb;
-  --color-brand-950: #02004b;
-  --color-brand-900: #000070;
-  --color-brand-800: #001a92;
-  --color-brand-700: #0034b3;
-  --color-brand-600: #134ed1;
-  --color-brand-500: #2b68ee;
-  --color-brand-400: #4483ff;
-  --color-brand-300: #5e9eff;
-  --color-brand-200: #7ab9ff;
-  --color-brand-100: #98d5ff;
-  --color-brand-50: #b8f0ff;
+  --color-brand-source: oklch(54% 0.215 262);
+  --color-brand-950: oklch(18% 0.128 265);
+  --color-brand-900: oklch(24% 0.171 264);
+  --color-brand-800: oklch(32% 0.191 264);
+  --color-brand-700: oklch(40% 0.205 263);
+  --color-brand-600: oklch(47% 0.210 262);
+  --color-brand-500: oklch(55% 0.212 262);
+  --color-brand-400: oklch(63% 0.196 262);
+  --color-brand-300: oklch(70% 0.158 258);
+  --color-brand-200: oklch(77% 0.120 252);
+  --color-brand-100: oklch(84% 0.086 239);
+  --color-brand-50: oklch(92% 0.060 215);
 }
 ```
 
 Use it as your CSS entry, or copy its `@theme` block into yours. Three details to know:
 
-- **Values are hex** — the shades are computed in OKLCH, and the file writes them as hex.
+- **Values are oklch() by default** — the same model as Tailwind's own palette. The color space choice in Export switches the file to hex; the variable names stay the same.
 - **The source color has its own variable** — `--color-brand-source` gives you `bg-brand-source`, the exact color you started from.
 - **Color modes add their name** — with several modes, a shade becomes `--color-light-brand-500`, so each mode gets its own utilities.
 
@@ -135,7 +135,7 @@ Use it as your CSS entry, or copy its `@theme` block into yours. Three details t
 
 ## 5 · Or paste oklch() values into @theme (free)
 
-If you want `oklch()` values in your theme, use the CSS export, free on every plan. Choose Custom Properties (CSS), set the color space to OKLCH, and copy the result:
+Without /pro, the CSS export, free on every plan, gives you the same `oklch()` values. Choose Custom Properties (CSS), set the color space to OKLCH, and copy the result:
 
 ```css
 :root {
@@ -159,17 +159,17 @@ Rename the `--brand-` prefix to `--color-brand-` and move the lines into `@theme
 }
 ```
 
-The CSS export writes lightness as a whole percentage and hue as a whole degree, so these values can differ slightly from the hex file. Pick one export as your source of truth.
+Both exports write `oklch()` the same way, lightness as a whole percentage and hue as a whole degree, so the values match the Tailwind file. Pick one export as your source of truth.
 
 ## Do you need a fallback for oklch() or P3?
 
 Not inside Tailwind v4's own support range. Tailwind v4 [does not work in browsers older](https://tailwindcss.com/docs/upgrade-guide#browser-requirements) than Safari 16.4, Chrome 111 and Firefox 128, and MDN lists [`oklch()`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/oklch) in every major browser since May 2023. If you must support older browsers, Tailwind recommends staying on v3.4.
 
-On gamut, hex is sRGB by definition, so the Tailwind file shows the same colors on every screen. Tailwind's default palette goes beyond sRGB in places; the shades in the Tailwind file stay inside it. P3 values are an option of the CSS export only, not of the Tailwind files. For why OKLCH is the better space for tokens and CSS, see [LCH vs OKLCH for design systems](/blog/lch-vs-oklch-for-design-systems).
+On gamut, Tailwind's default palette goes beyond sRGB in places; by default the shades are sRGB colors, whether you write them in `oklch()` or hex. P3 values are an option of the CSS export only, not of the Tailwind files. For why OKLCH is the better space for tokens and CSS, see [LCH vs OKLCH for design systems](/blog/lch-vs-oklch-for-design-systems).
 
 ## Still on Tailwind v3?
 
-Choose Tailwind v3 (JS) in Export. You get a `tailwind.config.js` file whose `theme.colors` holds every shade, as in `colors.brand['500']`. It sets `theme.colors` directly, so it replaces Tailwind's default colors, like `--color-*: initial` in v4.
+Choose Tailwind v3 (JS) in Export. You get a `<palette>.tailwind.config.js` file whose `theme.colors` holds every shade, as in `colors.brand['500']`. It sets `theme.colors` directly, so it replaces Tailwind's default colors, like `--color-*: initial` in v4.
 
 When you upgrade, export the same palette again as Tailwind v4 rather than converting the file. Tailwind v4 can still [load a JavaScript config](https://tailwindcss.com/docs/upgrade-guide#using-a-javascript-config-file) through `@config`, but it no longer detects one automatically.
 

@@ -56,7 +56,7 @@ Pick tokens when your design system has modes, when you plan semantic tokens on 
 
 ### 1 · Build the palette
 
-[Add UI Color Palette to Penpot](/penpot), then create a palette from your source colors. Pick a lightness scale: the Tailwind and Material 3 presets are free, with fixed stops, and a Custom set takes up to 6 stops on /basic and 24 on /pro. The stop names become token names, so choose the scale your developers already use.
+[Add UI Color Palette to Penpot](/penpot), then create a palette from your source colors. Pick a lightness scale: the Tailwind and Material 3 presets are free, with fixed stops, and a Custom set takes up to 8 stops on /basic and 24 on /pro. The stop names become token names, so choose the scale your developers already use.
 
 Check the WCAG 2.1 and APCA score of each shade before you sync. To set the stops by contrast, see [how to build an accessible color scale](/blog/how-to-build-an-accessible-color-scale).
 

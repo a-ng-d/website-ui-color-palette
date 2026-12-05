@@ -115,7 +115,7 @@ To build a WCAG color palette that also reads well under APCA, UI Color Palette 
 
 1. **Set your foreground colors** — pick the light and dark foreground colors your interface uses. Black `#000` and white `#FFF` are the defaults, and every score is computed against both.
 2. **Read both scores on every shade** — each shade shows its WCAG 2.1 ratio and its APCA score for the light and the dark foreground color, on the free /basic plan. Hover a ratio to see its A, AA or AAA grade.
-3. **Set target ratios** — switch the scale from `Lightness` to `Contrast ratio` and type the ratio each stop must reach against the light or dark foreground color, from 1 to 21. The lightness is recomputed until the ratio is met. Targets use the WCAG ratio, so check the APCA score afterwards.
+3. **Set target ratios** — in the `Contrast ratio` section of the Scale panel, under `Lightness`, type the ratio each stop must reach against the light or dark foreground color, from 1 to 21. The lightness is recomputed for it, and the shade comes closest to the target in HSLuv (/pro); in other color spaces read the ratio shown on the shade. Targets use the WCAG ratio, so check the APCA score afterwards.
 4. **Check the details on /pro** — filter the shades that pass or fail WCAG or APCA, read the score interval of each stop, and open the contrast report: sample text and font weight, the WCAG grade (A, AA or AAA), the APCA score, a readability score based on APCA and a minimum font size.
 
 The docs walk through each setting in [Adjust the contrast configuration](https://docs.ui-color-palette.com/guides/master-a-color-palette#adjust-the-contrast-configuration).
