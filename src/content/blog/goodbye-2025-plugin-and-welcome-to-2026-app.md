@@ -70,7 +70,7 @@ This localization isn't just translation — it's a cultural adaptation so every
 
 The goal isn't simply to add features, but to build a reproducible model. An architecture that enables rapid deployment to new platforms, integration of new services, and app evolution without rebuilding from scratch.
 
-UI Color Palette is no longer a plugin — it's a mini-app. And this mini-app is built to grow.
+UI Color Palette is no longer a plugin — it's a mini-app. And this mini-app is built to grow. See where it went next in [3 ways AI now builds, audits and deploys your color systems](/blog/3-ways-ai-now-builds-audits-and-deploys-your-color-systems).
 
 Not using it yet? [Download UI Color Palette](/download) for Figma, Penpot, Sketch or Framer.
 

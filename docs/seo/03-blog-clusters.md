@@ -126,3 +126,16 @@ Candidates for wave 2:
 | 2026-11-04 | Wave 1 complete: articles 7, 9, 10, 12, 13, 14 and 15 drafted, reviewed and scheduled through 2026-12-22; platform-page FAQs support `article` links |
 | 2026-11-04 | Phase 3 marked done; home "Latest posts" section is a single-row modular grid (title fixed at 1/4, up to 3 posts sharing the remaining 3/4) |
 | 2026-11-04 | Remaining media (clips, Penpot and Claude desktop captures) moved to [phase 3 bis](03b-blog-media.md); screenshots of the web app done; first clip embedded |
+
+## Internal links to add when an article goes live
+
+From the SEO review of 2026-12-05: these articles get no link from another post. A live article must not link to a scheduled one (production leaves it out until its date, so the link would be a 404), so each link is added on or after the target's `pubDate`.
+
+| On or after | Target | Add a link from |
+| --- | --- | --- |
+| 2026-12-11 | `swiftui-and-jetpack-compose-color-palette` | `export-colors-to-dtcg-and-style-dictionary` (Next steps), `primitive-vs-semantic-color-tokens` (Next steps) |
+| 2026-12-15 | `sync-a-color-palette-to-penpot-design-tokens` | `export-colors-to-dtcg-and-style-dictionary` (Next steps), `primitive-vs-semantic-color-tokens` (Next steps) |
+| 2026-12-18 | `ai-color-palette-generator-from-a-prompt` | `3-ways-ai-now-builds-audits-and-deploys-your-color-systems` (next to the AI generator link, line 83) |
+| 2026-12-22 | `color-palette-from-image` | `ai-color-palette-generator-from-a-prompt` (Try it), `3-ways-ai-now-builds-audits-and-deploys-your-color-systems` |
+
+Done on 2026-12-05: `perceptual-lightness-explained` ← `oklch-vs-hsl-for-ui-palettes`, `lch-vs-oklch-for-design-systems`; `3-ways-ai-now-builds-audits-and-deploys-your-color-systems` ← `goodbye-2025-plugin-and-welcome-to-2026-app`.

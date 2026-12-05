@@ -68,7 +68,7 @@ In a design system, low chroma is where you spend most of your blue: page backgr
 
 ## How do lightness and chroma behave?
 
-Both spaces have a perceptual lightness, so a step in L looks like a step whatever the hue. That is the shared advantage over HSL, covered in [OKLCH vs HSL for UI palettes](/blog/oklch-vs-hsl-for-ui-palettes); between LCH and OKLCH, the differences are elsewhere.
+Both spaces have a perceptual lightness, so a step in L looks like a step whatever the hue. That is the shared advantage over HSL, covered in [OKLCH vs HSL for UI palettes](/blog/oklch-vs-hsl-for-ui-palettes), and what that lightness measures is explained in [perceptual lightness explained](/blog/perceptual-lightness-explained); between LCH and OKLCH, the differences are elsewhere.
 
 - **Scale of the numbers** — LCH lightness runs from 0 to 100, OKLCH from 0 to 1. Your token docs, your converters and your lint rules must agree on which one they read.
 - **Chroma is absolute in both** — a chroma value means roughly the same colorfulness on any hue. The most colorful value a screen can show depends on hue and lightness, so a single chroma across a whole palette will overshoot on some hues.

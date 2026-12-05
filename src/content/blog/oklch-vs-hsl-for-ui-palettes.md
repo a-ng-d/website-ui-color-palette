@@ -38,7 +38,7 @@ Each fix becomes a manual tweak per color, and the scale stops being a system.
 
 ## Why is HSL lightness not perceptual?
 
-The HSL color space is a reshaping of RGB. Its lightness is the average of the largest and smallest of the three channels, so it knows nothing about the eye, which is far more sensitive to green than to blue. The W3C says it plainly in [CSS Color Module Level 4](https://www.w3.org/TR/css-color-4/#the-hsl-notation): HSL lightness "does not correspond to the visual perception of lightness across hues."
+The HSL color space is a reshaping of RGB. Its lightness is the average of the largest and smallest of the three channels, so it knows nothing about the eye, which is far more sensitive to green than to blue. The W3C says it plainly in [CSS Color Module Level 4](https://www.w3.org/TR/css-color-4/#the-hsl-notation): HSL lightness "does not correspond to the visual perception of lightness across hues." What the eye does measure, and how L\*, OKLCH L and luminance relate, is covered in [perceptual lightness explained](/blog/perceptual-lightness-explained).
 
 The six pure hues at `hsl(… 100% 50%)` show the gap. We measured each one twice: its OKLCH lightness, and its contrast with white text using the [WCAG 2.1 relative luminance formula](https://www.w3.org/TR/WCAG21/#dfn-relative-luminance).
 
