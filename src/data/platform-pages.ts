@@ -219,7 +219,7 @@ export const figmaPage: PlatformPage = {
           ],
         },
       ],
-      note: 'Figma itself caps variable modes per collection: 1 on the Starter plan, 10 on Professional and Organization.',
+      note: 'Figma itself caps variable modes per collection: 10 on Professional, 20 on Organization, unlimited with extended collections on Enterprise; Starter has no variable modes beyond the default.',
     },
   ],
   faq: {
@@ -247,7 +247,7 @@ export const figmaPage: PlatformPage = {
       },
       {
         question: 'How many color modes can a palette sync as variable modes?',
-        answer: `Up to the lower of two caps: your UI Color Palette plan (2 color modes on /basic, unlimited on /pro) and your Figma plan (1 mode per collection on Starter, 10 on Professional and Organization). A color mode that cannot get its own variable mode is skipped with a warning, and the rest of the sync goes through. See how to build them in a ${htmlLink('/capabilities/light-dark-themes', 'dark mode color palette')}.`,
+        answer: `Up to the lower of two caps: your UI Color Palette plan (2 color modes on /basic, unlimited on /pro) and your Figma plan (only the default mode on Starter, 10 per collection on Professional, 20 on Organization). A color mode that cannot get its own variable mode is skipped with a warning, and the rest of the sync goes through. See how to build them in a ${htmlLink('/capabilities/light-dark-themes', 'dark mode color palette')}.`,
       },
       {
         question:

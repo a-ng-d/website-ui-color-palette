@@ -2086,7 +2086,7 @@ export const modesPage: CapabilityPage = {
           ],
         },
       ],
-      note: 'Figma caps variable modes per collection: 1 on the Starter plan, 10 on Professional and Organization.',
+      note: 'Figma caps variable modes per collection: 10 on Professional, 20 on Organization, unlimited with extended collections on Enterprise; Starter has no variable modes beyond the default.',
     },
   ],
   faq: {
