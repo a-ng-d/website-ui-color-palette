@@ -176,12 +176,16 @@ export const videoObject = (
 ) => ({
   '@type': 'VideoObject',
   name: video.title,
-  description: post.description,
+  // A hosted clip's caption already says what it shows; an embed keeps the article's description.
+  description: video.provider === 'File' ? video.title : post.description,
   thumbnailUrl:
     video.provider === 'YouTube'
       ? `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`
       : post.image,
-  embedUrl: video.src,
+  // Google needs an absolute URL: the file itself for a hosted clip, the player for an embed.
+  ...(video.provider === 'File'
+    ? { contentUrl: absolute(video.src) }
+    : { embedUrl: video.src }),
   ...(post.published ? { uploadDate: post.published.toISOString() } : {}),
 })
 
