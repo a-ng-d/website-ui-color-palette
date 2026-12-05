@@ -6,6 +6,7 @@ coverAlt: A blue color scale from 50 to 950 with its contrast ratio against whit
 author: Aurélien Grimaud
 authorUrl: https://uicp.ylb.lt/network
 pubDate: 2026-11-17
+updatedDate: 2026-12-05
 tags: [accessibility, contrast, color-scale, wcag]
 category: Guides
 pillar: /capabilities/wcag-apca-contrast
@@ -126,9 +127,9 @@ A scale is accessible when people use it the right way, so publish the pairs, no
 
 UI Color Palette applies one scale to all your source colors and scores every shade, in its Figma, Penpot, Sketch and Framer plugins.
 
-- **Start from a preset** — Tailwind (11 stops, 50 to 950) and Material 3 (13 stops, 0 to 100) are on every plan, the other named presets on /pro. A preset keeps its own stops: you can't add or remove any. A `Custom` set takes up to 8 stops on /basic and 24 on /pro.
+- **Start from a preset** — Tailwind (11 stops, 50 to 950), Material Design and Spectrum 1 are on every plan; Material 3 and the other named presets are on /pro. A preset keeps its own stops: you can't add or remove any. A `Custom` set takes up to 8 stops on /basic and 24 on /pro.
 - **Type targets, not lightness** — the Scale panel shows a `Contrast ratio` section under `Lightness`: enter each stop's ratio against the light or dark foreground color, from 1 to 21. The stop's lightness is recomputed for it, other stops may shift to keep the scale in order, and both sections edit the same scale. HSLuv, a /pro color space, comes closest to the targets: in our test, 5.5 on stop 600 gave 5.55:1. In OKLCH, the default, the shade can end far from the target, so read its ratio.
-- **Set each color mode** — a color mode has its own lightness scale, its own light and dark foreground colors, and its own palette background, so your dark mode gets its own targets. /basic includes 2 color modes.
+- **Set each color mode** — a color mode has its own lightness scale and its own light and dark foreground colors, so your dark mode gets its own targets. /basic includes 2 color modes.
 - **Read every shade** — each shade shows its WCAG 2.1 ratio and APCA score against both foreground colors; hover a ratio to see its A, AA or AAA grade.
 - **Catch the weak hue on /pro** — the score interval shows the gap between the lowest and highest score at a stop, across your colors, which is step 5 at a glance. Pass and fail filters and the contrast report add the details.
 

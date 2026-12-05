@@ -360,7 +360,7 @@ export const glossaryTerms: GlossaryTerm[] = [
       `Scales built in HSL break that promise, because HSL lightness does not match how light a color looks. Building them in a perceptual space such as ${htmlLink('/glossary/oklch', 'OKLCH')} keeps the steps even across hues, and the ${htmlLink('/glossary/wcag-contrast-ratio', 'WCAG contrast ratio')} of each stop tells you which ones are safe for text.`,
     ],
     inProduct: [
-      'UI Color Palette turns each source color into a scale, in Figma, Penpot, Sketch and Framer, from a built-in preset — Material 3 and Tailwind on every plan, the other named presets on /pro — or from a custom set of stops.',
+      'UI Color Palette turns each source color into a scale, in Figma, Penpot, Sketch and Framer, from a built-in preset — Tailwind, Material Design and Spectrum 1 on every plan, Material 3 and the other named presets on /pro — or from a custom set of stops.',
       'Each stop can be set by its lightness or by a target contrast ratio, and an easing curve shapes how the steps are spread. On /pro, you can also shift the hue and chroma of the whole scale.',
     ],
     visual: 'scale',

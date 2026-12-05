@@ -87,7 +87,7 @@ The extraction starts from random seeds, so two runs on the same image can diffe
 
 ### 3 · Create the palette and pick a scale
 
-Create the palette from these colors: it opens right away, with a scale for each color. Then choose the stops. Tailwind (11 stops, 50 to 950) and Material 3 (13 stops, 0 to 100) are free and keep their own fixed stops; a `Custom` set takes up to 8 stops on /basic and 24 on /pro.
+Create the palette from these colors: it opens right away, with a scale for each color. Then choose the stops. Tailwind (11 stops, 50 to 950) is free and keeps its own fixed stops, like Material Design and Spectrum 1, while Material 3 is on /pro; a `Custom` set takes up to 8 stops on /basic and 24 on /pro.
 
 ### 4 · Reassign the source colors
 

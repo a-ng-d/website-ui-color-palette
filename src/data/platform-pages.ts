@@ -155,7 +155,7 @@ export const figmaPage: PlatformPage = {
       },
       {
         title: 'Tune the scale and the contrast',
-        text: 'Pick a scale preset (Material 3 and Tailwind are free), set each stop by lightness or target contrast ratio, and read the WCAG 2.1 and APCA score of every shade.',
+        text: 'Pick a scale preset (Tailwind, Material Design and Spectrum 1 are free), set each stop by lightness or target contrast ratio, and read the WCAG 2.1 and APCA score of every shade.',
       },
       {
         title: 'Sync with local styles or variables',
@@ -197,7 +197,7 @@ export const figmaPage: PlatformPage = {
       id: 'plans',
       title: 'What you get on each plan in Figma',
       intro:
-        'Syncing with your Figma library is free. Volume, documentation and most code formats are on /pro.',
+        'Syncing with your Figma library and generating documentation are paid in monthly credits on /basic and unlimited on /pro. Volume and most code formats are on /pro.',
       caption: 'UI Color Palette for Figma, per plan',
       rowHeader: 'Feature',
       columns: ['/basic', '/pro'],
@@ -205,7 +205,10 @@ export const figmaPage: PlatformPage = {
         { label: 'Palettes per page', values: ['1', 'Unlimited'] },
         { label: 'Source colors per palette', values: ['5', 'Unlimited'] },
         { label: 'Color modes per palette', values: ['2', 'Unlimited'] },
-        { label: 'Sync with local styles and variables', values: [true, true] },
+        {
+          label: 'Sync with local styles and variables (credits on /basic)',
+          values: [true, true],
+        },
         {
           label: 'WCAG 2.1 and APCA score on every shade',
           values: [true, true],
@@ -342,7 +345,7 @@ export const penpotPage: PlatformPage = {
       },
       {
         title: 'Tune the scale and the contrast',
-        text: 'Pick a scale preset (Material 3 and Tailwind are free), set each stop by lightness or target contrast ratio, and read the WCAG 2.1 and APCA score of every shade.',
+        text: 'Pick a scale preset (Tailwind, Material Design and Spectrum 1 are free), set each stop by lightness or target contrast ratio, and read the WCAG 2.1 and APCA score of every shade.',
       },
       {
         title: 'Sync with tokens',
@@ -385,7 +388,7 @@ export const penpotPage: PlatformPage = {
       id: 'plans',
       title: 'What you get on each plan in Penpot',
       intro:
-        'Syncing with Penpot tokens and library colors is free. Volume, documentation and most code formats are on /pro.',
+        'Syncing with Penpot tokens and library colors and generating documentation are paid in monthly credits on /basic and unlimited on /pro. Volume and most code formats are on /pro.',
       caption: 'UI Color Palette for Penpot, per plan',
       rowHeader: 'Feature',
       columns: ['/basic', '/pro'],
@@ -393,7 +396,10 @@ export const penpotPage: PlatformPage = {
         { label: 'Palettes per page', values: ['1', 'Unlimited'] },
         { label: 'Source colors per palette', values: ['5', 'Unlimited'] },
         { label: 'Color modes per palette', values: ['2', 'Unlimited'] },
-        { label: 'Sync with tokens and library colors', values: [true, true] },
+        {
+          label: 'Sync with tokens and library colors (credits on /basic)',
+          values: [true, true],
+        },
         {
           label: 'WCAG 2.1 and APCA score on every shade',
           values: [true, true],
@@ -530,7 +536,7 @@ export const sketchPage: PlatformPage = {
       },
       {
         title: 'Tune the scale and the contrast',
-        text: 'Pick a scale preset (Material 3 and Tailwind are free), set each stop by lightness or target contrast ratio, and read the WCAG 2.1 and APCA score of every shade.',
+        text: 'Pick a scale preset (Tailwind, Material Design and Spectrum 1 are free), set each stop by lightness or target contrast ratio, and read the WCAG 2.1 and APCA score of every shade.',
       },
       {
         title: 'Sync with variables or styles',
@@ -574,7 +580,7 @@ export const sketchPage: PlatformPage = {
       id: 'plans',
       title: 'What you get on each plan in Sketch',
       intro:
-        'Syncing with Sketch variables and styles is free. Volume, documentation and most code formats are on /pro.',
+        'Syncing with Sketch variables and styles and generating documentation are paid in monthly credits on /basic and unlimited on /pro. Volume and most code formats are on /pro.',
       caption: 'UI Color Palette for Sketch, per plan',
       rowHeader: 'Feature',
       columns: ['/basic', '/pro'],
@@ -582,7 +588,10 @@ export const sketchPage: PlatformPage = {
         { label: 'Palettes per document', values: ['1', 'Unlimited'] },
         { label: 'Source colors per palette', values: ['5', 'Unlimited'] },
         { label: 'Color modes per palette', values: ['2', 'Unlimited'] },
-        { label: 'Sync with variables and layer styles', values: [true, true] },
+        {
+          label: 'Sync with variables and layer styles (credits on /basic)',
+          values: [true, true],
+        },
         {
           label: 'WCAG 2.1 and APCA score on every shade',
           values: [true, true],
@@ -717,7 +726,7 @@ export const framerPage: PlatformPage = {
       },
       {
         title: 'Tune the scale and the contrast',
-        text: 'Pick a scale preset (Material 3 and Tailwind are free), set each stop by lightness or target contrast ratio, and read the WCAG 2.1 and APCA score of every shade.',
+        text: 'Pick a scale preset (Tailwind, Material Design and Spectrum 1 are free), set each stop by lightness or target contrast ratio, and read the WCAG 2.1 and APCA score of every shade.',
       },
       {
         title: 'Sync with the color styles',
@@ -764,7 +773,7 @@ export const framerPage: PlatformPage = {
       id: 'plans',
       title: 'What you get on each plan in Framer',
       intro:
-        'Syncing with Framer color styles is free. Volume, documentation and most code formats are on /pro.',
+        'Syncing with Framer color styles and generating documentation are paid in monthly credits on /basic and unlimited on /pro. Volume and most code formats are on /pro.',
       caption: 'UI Color Palette for Framer, per plan',
       rowHeader: 'Feature',
       columns: ['/basic', '/pro'],
@@ -775,7 +784,10 @@ export const framerPage: PlatformPage = {
         },
         { label: 'Source colors per palette', values: ['5', 'Unlimited'] },
         { label: 'Color modes per palette', values: ['2', 'Unlimited'] },
-        { label: 'Sync with color styles', values: [true, true] },
+        {
+          label: 'Sync with color styles (credits on /basic)',
+          values: [true, true],
+        },
         {
           label: 'WCAG 2.1 and APCA score on every shade',
           values: [true, true],

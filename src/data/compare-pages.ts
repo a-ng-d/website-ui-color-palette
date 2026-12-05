@@ -68,7 +68,7 @@ const coolors: ComparePage = {
       {
         label: 'Builds scales from your colors',
         values: [
-          '19 scale presets (Material 3 and Tailwind free, the rest on /pro) or your own stops',
+          '21 scale presets (Tailwind, Material Design and Spectrum 1 free, the rest on /pro) or your own stops',
           'Random and explore palettes, plus variation views of a color, such as shades',
         ],
       },
@@ -242,7 +242,7 @@ const leonardo: ComparePage = {
       {
         label: 'Builds scales from your colors',
         values: [
-          '19 scale presets (Material 3 and Tailwind free, the rest on /pro) or your own stops',
+          '21 scale presets (Tailwind, Material Design and Spectrum 1 free, the rest on /pro) or your own stops',
           'From your key colors and target contrast ratios, plus data-visualization scales',
         ],
       },
@@ -306,7 +306,7 @@ const leonardo: ComparePage = {
   },
   chooseUs: [
     'Your palette lives in a design file: UI Color Palette builds it in Figma, Penpot, Sketch or Framer and syncs it as variables, styles or tokens, so designers work with the same shades the code uses.',
-    'You want scales named like your design system — Material 3, Tailwind, Carbon and 13 more presets, with Material 3 and Tailwind free — and exports for Tailwind, SwiftUI, Compose and Android as well as tokens.',
+    'You want scales named like your design system — Material 3, Tailwind, Carbon and 15 more presets, with Tailwind, Material Design and Spectrum 1 free — and exports for Tailwind, SwiftUI, Compose and Android as well as tokens.',
   ],
   chooseThem: [
     'Contrast is your starting point and your team works in code: Leonardo generates every color from a target ratio, with WCAG 2 or APCA, and its JavaScript library generates adaptive themes in code.',
@@ -406,7 +406,7 @@ const materialThemeBuilder: ComparePage = {
     cta: { label: 'Get UI Color Palette', href: '/download' },
   },
   summary:
-    'Material Theme Builder, by Google, turns your key colors or an image into Material 3 color schemes computed in HCT, with light and dark themes at three contrast levels, and exports them for Android, Flutter and the web. UI Color Palette builds scales for any design system, from 19 presets including Material 3, in four design tools.',
+    'Material Theme Builder, by Google, turns your key colors or an image into Material 3 color schemes computed in HCT, with light and dark themes at three contrast levels, and exports them for Android, Flutter and the web. UI Color Palette builds scales for any design system, from 21 presets including Material 3 (on /pro), in four design tools.',
   table: {
     id: 'features',
     title: 'UI Color Palette and Material Theme Builder, side by side',
@@ -425,7 +425,7 @@ const materialThemeBuilder: ComparePage = {
       {
         label: 'Builds scales from your colors',
         values: [
-          '19 scale presets (Material 3 and Tailwind free, the rest on /pro) or your own stops',
+          '21 scale presets (Tailwind, Material Design and Spectrum 1 free, the rest on /pro) or your own stops',
           'Material 3 tonal palettes and schemes from your key colors or an image',
         ],
       },
@@ -515,7 +515,7 @@ const materialThemeBuilder: ComparePage = {
       },
       {
         question: 'Is Material Theme Builder free?',
-        answer: `Yes. UI Color Palette has a free /basic plan, which includes the Material 3 preset, and a /pro plan (see ${htmlLink('/pricing', 'pricing')}).`,
+        answer: `Yes. UI Color Palette has a free /basic plan, which includes the Tailwind and Material Design presets, and a /pro plan, which adds the Material 3 preset (see ${htmlLink('/pricing', 'pricing')}).`,
       },
     ],
   },
@@ -585,7 +585,7 @@ const radixColors: ComparePage = {
     cta: { label: 'Get UI Color Palette', href: '/download' },
   },
   summary:
-    'Radix Colors is an open source set of 31 hand-tuned scales of 12 steps, with dark, alpha and P3 versions, installed as an npm package, plus a generator for custom accent and gray scales. UI Color Palette generates scales from your own colors, on 19 presets including a 12-step Radix one, inside your design tool.',
+    'Radix Colors is an open source set of 31 hand-tuned scales of 12 steps, with dark, alpha and P3 versions, installed as an npm package, plus a generator for custom accent and gray scales. UI Color Palette generates scales from your own colors, on 21 presets including a 12-step Radix one, inside your design tool.',
   table: {
     id: 'features',
     title: 'UI Color Palette and Radix Colors, side by side',
@@ -604,7 +604,7 @@ const radixColors: ComparePage = {
       {
         label: 'Builds scales from your colors',
         values: [
-          '19 scale presets (Material 3 and Tailwind free, the rest on /pro) or your own stops',
+          '21 scale presets (Tailwind, Material Design and Spectrum 1 free, the rest on /pro) or your own stops',
           '31 hand-tuned 12-step scales; a generator for custom accent and gray scales',
         ],
       },
@@ -667,7 +667,7 @@ const radixColors: ComparePage = {
     ],
   },
   chooseUs: [
-    'Your brand colors are not in a curated set: UI Color Palette scales your own colors, on the 12 steps of its Radix preset or any of 18 other presets (Material 3 and Tailwind free, the rest on /pro), and shows the WCAG 2.1 ratio and APCA score of every shade.',
+    'Your brand colors are not in a curated set: UI Color Palette scales your own colors, on the 12 steps of its Radix preset or any of 20 other presets (Tailwind, Material Design and Spectrum 1 free, the rest on /pro), and shows the WCAG 2.1 ratio and APCA score of every shade.',
     'Your palette must live in a design file and in several codebases: it syncs to Figma, Penpot, Sketch and Framer and exports Tailwind or DTCG tokens, and SwiftUI or Compose from Figma, Penpot or Sketch.',
   ],
   chooseThem: [
@@ -794,7 +794,7 @@ const realtimeColors: ComparePage = {
       {
         label: 'Builds scales from your colors',
         values: [
-          '19 scale presets (Material 3 and Tailwind free, the rest on /pro) or your own stops',
+          '21 scale presets (Tailwind, Material Design and Spectrum 1 free, the rest on /pro) or your own stops',
           'Five role colors, chosen or randomized, previewed on a website layout; shades can be exported',
         ],
       },

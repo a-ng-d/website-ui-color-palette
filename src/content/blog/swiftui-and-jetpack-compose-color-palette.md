@@ -28,7 +28,7 @@ To set up a SwiftUI or Jetpack Compose color palette, build the scale once in Fi
 
 Below: how each platform defines colors, what the UI Color Palette export writes, and how to connect two color modes to the system appearance.
 
-**What you need**: [UI Color Palette in Figma](/figma), Xcode or Android Studio. The palette, the Tailwind and Material 3 presets and the contrast scores are free on /basic. The Apple and Android exports need /pro, and work the same in Penpot and Sketch. Framer does not offer them.
+**What you need**: [UI Color Palette in Figma](/figma), Xcode or Android Studio. The palette, the Tailwind preset and the contrast scores are free on /basic. The Apple and Android exports need /pro, and work the same in Penpot and Sketch. Framer does not offer them.
 
 ## How do SwiftUI and UIKit define colors?
 
@@ -56,7 +56,7 @@ Apps that still use Views keep colors in `res/values/colors.xml` as `<color>` re
 
 ## 1 · Build the palette in Figma
 
-Add your source colors, for example a Blue at `#2563EB`, and pick a scale. The Tailwind and Material 3 presets are free with fixed stops. A Custom set lets you choose your stops: up to 8 on /basic, 24 on /pro.
+Add your source colors, for example a Blue at `#2563EB`, and pick a scale. The Tailwind preset is free with fixed stops; Material 3 is on /pro. A Custom set lets you choose your stops: up to 8 on /basic, 24 on /pro.
 
 If your app has a light and a dark appearance, add two color modes and name them Light and Dark. /basic includes 2 custom color modes. The names matter: the export puts each mode's name in front of every constant.
 

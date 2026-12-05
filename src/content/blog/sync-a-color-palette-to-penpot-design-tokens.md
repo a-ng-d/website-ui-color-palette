@@ -22,7 +22,7 @@ faq:
     answer: Yes. The plugin syncs the primitives, one token per shade. The Penpot skill of the UI Color Palette Claude plugin can add a semantic token layer whose tokens reference those primitives, and you can also write aliases by hand in Penpot.
 ---
 
-To sync a color palette to Penpot design tokens, build the palette in the UI Color Palette plugin, open the **Synchronize palette** menu and choose **Sync with local tokens**. Every shade becomes a native Penpot color token, grouped by source color, with one token set per color mode, and the sync is free on every plan.
+To sync a color palette to Penpot design tokens, build the palette in the UI Color Palette plugin, open the **Synchronize palette** menu and choose **Sync with local tokens**. Every shade becomes a native Penpot color token, grouped by source color, with one token set per color mode, and the sync is unlimited on /pro, or paid in monthly credits on /basic.
 
 There is no JSON file to export or import: the plugin writes the tokens through Penpot's plugin API. The sync is one-way and safe to repeat: existing tokens are updated in place, never duplicated.
 
@@ -38,7 +38,7 @@ Three Penpot concepts matter for a palette:
 
 ## Should you sync to tokens or to library colors?
 
-UI Color Palette syncs a palette to Penpot in two ways: **Sync with local tokens** and **Sync with local styles**, which adds the shades to the file's library colors. Both are free, both follow the same naming, and you can run both on the same palette.
+UI Color Palette syncs a palette to Penpot in two ways: **Sync with local tokens** and **Sync with local styles**, which adds the shades to the file's library colors. Both are paid in credits on /basic and unlimited on /pro, both follow the same naming, and you can run both on the same palette.
 
 | | Library colors | Design tokens |
 | --- | --- | --- |
@@ -56,7 +56,7 @@ Pick tokens when your design system has modes, when you plan semantic tokens on 
 
 ### 1 · Build the palette
 
-[Add UI Color Palette to Penpot](/penpot), then create a palette from your source colors. Pick a lightness scale: the Tailwind and Material 3 presets are free, with fixed stops, and a Custom set takes up to 8 stops on /basic and 24 on /pro. The stop names become token names, so choose the scale your developers already use.
+[Add UI Color Palette to Penpot](/penpot), then create a palette from your source colors. Pick a lightness scale: the Tailwind preset is free, with fixed stops (Material 3 is on /pro), and a Custom set takes up to 8 stops on /basic and 24 on /pro. The stop names become token names, so choose the scale your developers already use.
 
 Check the WCAG 2.1 and APCA score of each shade before you sync. To set the stops by contrast, see [how to build an accessible color scale](/blog/how-to-build-an-accessible-color-scale).
 
@@ -112,7 +112,7 @@ You have two ways to add that layer in Penpot:
 ## What are the limits and availability?
 
 - **Penpot only** — tokens sync on Penpot. Figma and Sketch sync to variables, and Framer to color styles.
-- **Free on every plan** — sync with tokens, sync with library colors and the deep sync preferences. /basic caps the palette at one per page, 5 source colors and 2 color modes.
+- **Credits on /basic, unlimited on /pro** — sync with tokens and with library colors uses the 500 monthly credits of /basic; the deep sync preferences are on /pro. /basic also caps the palette at one per page, 5 source colors and 2 color modes.
 - **One-way** — editing a token in Penpot does not change the palette.
 - **Primitives only** — the plugin creates no semantic tokens; that layer comes from Claude or from your own aliases.
 - **Files for code** — Penpot can export its tokens as JSON. Exports from the plugin to DTCG, Style Dictionary or Tailwind are on /pro, CSS is free: see [export colors to DTCG and Style Dictionary](/blog/export-colors-to-dtcg-and-style-dictionary).

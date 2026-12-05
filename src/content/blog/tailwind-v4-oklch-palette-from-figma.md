@@ -6,6 +6,7 @@ coverAlt: An 11-stop blue scale from 50 to 950 next to a Tailwind v4 @theme bloc
 author: Aurélien Grimaud
 authorUrl: https://uicp.ylb.lt/network
 pubDate: 2026-11-27
+updatedDate: 2026-12-05
 tags: [tailwind, oklch, color-scale, design-tokens]
 category: Guides
 pillar: /capabilities/tailwind-color-palette
@@ -79,7 +80,7 @@ Name each color the way you want its classes to read. A color named Brand become
 
 ## 2 · Apply the Tailwind preset
 
-In the scale, pick the Tailwind preset: 11 stops from 50 to 950, the same names as Tailwind's palette. It is free on every plan, like Material 3.
+In the scale, pick the Tailwind preset: 11 stops from 50 to 950, the same names as Tailwind's palette. It is free on every plan.
 
 A preset keeps its own stops, so you can't add or remove one. If you need a different set, a `Custom` scale takes up to 8 stops on /basic and 24 on /pro, but its names will no longer match Tailwind's.
 

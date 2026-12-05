@@ -21,7 +21,7 @@ faq:
   - question: Which color scale is easiest to make accessible?
     answer: One whose numbers carry contrast. In Material 3, the tone difference predicts the ratio; in Spectrum, each index has a target ratio, so 900 passes 4.5:1 against white on every hue. Tailwind's names don't encode contrast, so check each hue.
   - question: Can I switch a palette from Tailwind stops to Material 3 tones?
-    answer: Yes. In UI Color Palette, picking another preset recomputes the scale from your source colors with the new stops and names, on every plan for Tailwind and Material 3. Your shades and token names change with it, so update the code that uses them.
+    answer: Yes. In UI Color Palette, picking another preset recomputes the scale from your source colors with the new stops and names, on every plan for Tailwind and Spectrum 1, and on /pro for Material 3. Your shades and token names change with it, so update the code that uses them.
 ---
 
 Material 3 numbers its colors by tone, from 0 (black) to 100 (white), and tone is lightness: two tones 50 apart reach about 4.5:1 contrast on any hue. Tailwind names 11 stops from 50 to 950 that only give the order, so the same stop has a different contrast from one hue to the next. Adobe Spectrum ranks each stop by its contrast against the background, so blue-900 and yellow-900 pass the same ratio.
@@ -92,10 +92,10 @@ UI Color Palette has a preset for each of these [color scales](/glossary/color-s
 
 | Preset | Stops | Starting lightness | Plan |
 | --- | --- | --- | --- |
-| Material 3 | 13, from 0 to 100 | Each stop at its own number | Free |
+| Material 3 | 13, from 0 to 100 | Each stop at its own number | /pro |
 | Tailwind | 11, from 50 to 950 | 96 down to 16, in steps of 8 | Free |
-| Spectrum | 13, from 100 to 1300 | 96 down to 16, in steps of about 6.7 | /pro |
-| Spectrum Neutral | 11, from 50 to 900 | 100 down to 0, in steps of 10 | /pro |
+| Spectrum 1 | 13, from 100 to 1300 | 96 down to 16, in steps of about 6.7 | Free |
+| Spectrum 1 Neutral | 11, from 50 to 900 | 100 down to 0, in steps of 10 | Free |
 
 - **Stops are fixed** — a preset keeps its own stops: you can't add or remove one. A `Custom` set takes up to 8 stops on /basic and 24 on /pro.
 - **Material 3 in LCH** — lightness follows the palette's color space, and new palettes start in OKLCH. Switch to LCH, free on every plan: its L is the CIELAB lightness Material's tone is equivalent to, so "50 apart" carries over closely. Hue and chroma come from LCH, not HCT, so your shades won't match Material Theme Builder's; to see how the two differ, read [UI Color Palette vs Material Theme Builder](/compare/ui-color-palette-vs-material-theme-builder). Surface tones such as 98 and 6 aren't stops of the preset.
@@ -109,6 +109,6 @@ The docs list every preset in [Choose a lightness scale preset](https://docs.ui-
 
 ## Next steps
 
-- **See all 16 presets** — the [design system presets](/capabilities/design-system-presets) page lists every scale UI Color Palette offers, its stops and its plan.
+- **See all 18 presets** — the [design system presets](/capabilities/design-system-presets) page lists every scale UI Color Palette offers, its stops and its plan.
 - **Ship the Tailwind version** — [generate a Tailwind v4 OKLCH palette from Figma](/blog/tailwind-v4-oklch-palette-from-figma) takes the preset to an `@theme` block.
 - **Set contrast targets** — [how to build an accessible color scale](/blog/how-to-build-an-accessible-color-scale) gives each stop a ratio, Spectrum-style.

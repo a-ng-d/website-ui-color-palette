@@ -711,9 +711,13 @@ export const generatorPage: CapabilityPage = {
         },
         { label: 'Source colors per palette', values: ['5', 'Unlimited'] },
         { label: 'Color modes per palette', values: ['2', 'Unlimited'] },
-        { label: 'Material 3 and Tailwind presets', values: [true, true] },
         {
-          label: 'The other named presets (Radix, Spectrum, Carbon, Polaris…)',
+          label: 'Tailwind, Material Design and Spectrum 1 presets',
+          values: [true, true],
+        },
+        {
+          label:
+            'Material 3 and the other named presets (Radix, Spectrum 2, Carbon…)',
           values: [false, true],
         },
         { label: 'Stops in a Custom set', values: ['Up to 8', 'Up to 24'] },
@@ -727,7 +731,7 @@ export const generatorPage: CapabilityPage = {
         },
         { label: 'Source colors lock', values: [false, true] },
       ],
-      note: 'Syncing the palette with your styles, variables and tokens is free, and so is the CSS export; the other code formats are on /pro.',
+      note: 'Syncing the palette with your styles, variables and tokens is paid in monthly credits on /basic and unlimited on /pro; the CSS export is free, the other code formats are on /pro.',
     },
   ],
   faq: {
@@ -757,7 +761,7 @@ export const generatorPage: CapabilityPage = {
       {
         question: 'Is the color palette generator free?',
         answer:
-          'Yes, on the /basic plan: one palette per page or document, up to 5 source colors and 2 color modes, the Material 3 and Tailwind presets, Custom sets of up to 8 stops, sync with your design tool and the CSS export. /pro lifts the caps and adds the other presets, hue and chroma shifts, and the other code formats (Framer exports a narrower set).',
+          'Yes, on the /basic plan: one palette per page or document, up to 5 source colors and 2 color modes, the Tailwind, Material Design, Spectrum 1 and Spectrum 1 Neutral presets, Custom sets of up to 8 stops, sync with your design tool paid in monthly credits, and the CSS export. /pro lifts the caps and adds Material 3 and the other presets, hue and chroma shifts, and the other code formats (Framer exports a narrower set).',
       },
     ],
   },
@@ -851,7 +855,10 @@ export const tailwindPage: CapabilityPage = {
       rowHeader: 'Export',
       columns: ['Tailwind v4', 'Tailwind v3'],
       rows: [
-        { label: 'File', values: ['<palette>.tailwind.css', '<palette>.tailwind.config.js'] },
+        {
+          label: 'File',
+          values: ['<palette>.tailwind.css', '<palette>.tailwind.config.js'],
+        },
         {
           label: 'Format',
           values: ['CSS variables in an @theme block', 'A theme.colors object'],
@@ -891,7 +898,10 @@ export const tailwindPage: CapabilityPage = {
           label: 'Scale computation',
           values: ['OKLCH, by default', 'Stops 50 to 950'],
         },
-        { label: 'Tailwind v4 export', values: ['oklch() by default, hex option', '--color-blue-500'] },
+        {
+          label: 'Tailwind v4 export',
+          values: ['oklch() by default, hex option', '--color-blue-500'],
+        },
         {
           label: 'CSS export (free)',
           values: ['oklch(), rgb(), hex and more', '--blue-500'],
@@ -1981,7 +1991,7 @@ export const modesPage: CapabilityPage = {
       },
       {
         title: 'Set its background and text colors',
-        text: 'Give it a dark palette background, and the light and dark foreground colors your dark theme uses: the contrast scores are measured against them.',
+        text: 'Set the light and dark foreground colors your dark theme uses: the contrast scores are measured against them.',
       },
       {
         title: 'Tune its scale',
@@ -2018,9 +2028,9 @@ export const modesPage: CapabilityPage = {
           values: ['The colors every contrast score is measured against'],
         },
         {
-          label: 'Palette background',
+          label: 'Document background',
           values: [
-            'The background the shades are shown on, darker for a dark mode',
+            'The background of the documents the plugin generates for this mode',
           ],
         },
         {
@@ -2155,7 +2165,7 @@ export const presetsPage: CapabilityPage = {
   seo: {
     title: 'Material 3 Color Palette & Design Scales — UI Color Palette',
     description:
-      'Start a palette from 16 design system color scales — Material 3, Spectrum, Atlassian, Carbon, Polaris, Fluent, Tailwind and more — in your design tool.',
+      'Start a palette from 18 design system color scales — Material 3, Spectrum, Atlassian, Carbon, Polaris, Fluent, Tailwind and more — in your design tool.',
   },
   hero: {
     title: 'Material 3 color palette and 15 more design system color scales',
@@ -2165,7 +2175,7 @@ export const presetsPage: CapabilityPage = {
   },
   overview: {
     title: 'Which color scale should your design system use?',
-    lead: 'Choose the color scale your codebase already uses, so designers and developers share the same stop names. UI Color Palette has 16 presets inspired by design systems — Material 3, Tailwind, Spectrum, Atlassian, Carbon, Polaris, Fluent and more — plus 3 custom sets. Material 3 and Tailwind are free, and every stop is computed from your own colors.',
+    lead: 'Choose the color scale your codebase already uses, so designers and developers share the same stop names. UI Color Palette has 18 presets inspired by design systems — Material 3, Tailwind, Spectrum, Atlassian, Carbon, Polaris, Fluent and more — plus 3 custom sets. Tailwind, Material Design, Spectrum 1 and Spectrum 1 Neutral are free, and every stop is computed from your own colors.',
     demo: 'presets',
   },
   how: {
@@ -2179,7 +2189,7 @@ export const presetsPage: CapabilityPage = {
     steps: [
       {
         title: 'Pick a preset',
-        text: 'In the scale settings, choose a preset, grouped by family: Google, Frameworks, Atlassian, Adobe and more. Material 3 and Tailwind are free.',
+        text: 'In the scale settings, choose a preset, grouped by family: Google, Frameworks, Atlassian, Adobe and more. Tailwind, Material Design, Spectrum 1 and Spectrum 1 Neutral are free.',
       },
       {
         title: 'Get the stops',
@@ -2198,20 +2208,20 @@ export const presetsPage: CapabilityPage = {
   tables: [
     {
       id: 'presets',
-      title: 'The 16 design system presets',
+      title: 'The 18 design system presets',
       intro:
-        'UI Color Palette has 16 design system presets: Material 3 (13 stops, 0 to 100) and Tailwind (11 stops, 50 to 950) are free; the other 14 are on /pro. Each follows the stop names and count of the design system it is inspired by; the colors come from your palette.',
+        'UI Color Palette has 18 design system presets: Tailwind (11 stops, 50 to 950), Material Design (10 stops, 50 to 900), Spectrum 1 (13 stops, 100 to 1300) and Spectrum 1 Neutral (11 stops, 50 to 900) are free; the other 14, including Material 3, are on /pro. Each follows the stop names and count of the design system it is inspired by; the colors come from your palette.',
       caption: 'Design system color scale presets',
       rowHeader: 'Preset',
       columns: ['Inspired by', 'Stops', 'Names', 'Plan'],
       rows: [
         {
           label: 'Material Design',
-          values: ['Google', '10', '50 to 900', '/pro'],
+          values: ['Google', '10', '50 to 900', 'Free'],
         },
         {
           label: 'Material 3',
-          values: ['Google', '13', '0 to 100', 'Free'],
+          values: ['Google', '13', '0 to 100', '/pro'],
         },
         {
           label: 'Tailwind',
@@ -2240,10 +2250,15 @@ export const presetsPage: CapabilityPage = {
           label: 'ADS Foundations Neutral',
           values: ['Atlassian', '12', '0 to 1100', '/pro'],
         },
-        { label: 'Spectrum', values: ['Adobe', '13', '100 to 1300', '/pro'] },
+        { label: 'Spectrum 1', values: ['Adobe', '13', '100 to 1300', 'Free'] },
         {
-          label: 'Spectrum Neutral',
-          values: ['Adobe', '11', '50 to 900', '/pro'],
+          label: 'Spectrum 1 Neutral',
+          values: ['Adobe', '11', '50 to 900', 'Free'],
+        },
+        { label: 'Spectrum 2', values: ['Adobe', '16', '100 to 1600', '/pro'] },
+        {
+          label: 'Spectrum 2 Neutral',
+          values: ['Adobe', '13', '25 to 1000', '/pro'],
         },
         { label: 'Carbon', values: ['IBM', '10', '10 to 100', '/pro'] },
         { label: 'Base', values: ['Uber', '8', '50 to 700', '/pro'] },
@@ -2290,7 +2305,7 @@ export const presetsPage: CapabilityPage = {
       },
       {
         question: 'Which design system presets are free?',
-        answer: `Material 3 and Tailwind, plus the 3 Custom sets with up to 8 stops. The other 14 presets, from Radix to Fluent, are on /pro (see ${htmlLink('/pricing', 'pricing')}).`,
+        answer: `Tailwind, Material Design, Spectrum 1 and Spectrum 1 Neutral, plus the 3 Custom sets with up to 8 stops. The other 14 presets, from Material 3 to Fluent, are on /pro (see ${htmlLink('/pricing', 'pricing')}).`,
       },
       {
         question: 'Does UI Color Palette have a 12-step scale like Radix?',
