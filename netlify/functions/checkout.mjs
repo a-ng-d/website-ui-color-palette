@@ -31,8 +31,10 @@ const json = (body, status = 200) =>
     },
   })
 
-export default async (request) => {
+export default async (request, context) => {
   const url = new URL(request.url)
+  const customerIp =
+    context?.ip ?? request.headers.get('x-nf-client-connection-ip') ?? null
   const product = url.searchParams.get('product') ?? ''
   const wantsJson = url.searchParams.get('format') === 'json'
 
@@ -55,6 +57,10 @@ export default async (request) => {
         success_url:
           process.env.POLAR_SUCCESS_URL || 'https://app.ui-color-palette.com',
         embed_origin: url.origin,
+        metadata: {
+          source: 'website',
+        },
+        ...(customerIp ? { customer_ip_address: customerIp } : {}),
         ...(discount ? { discount_id: discount } : {}),
       }),
     }).catch(() => null)
