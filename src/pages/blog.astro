@@ -61,21 +61,12 @@ const posts = await getPosts()
 
 <style>
   .blog-list__grid {
-    --post-card-height: 560px;
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--space-gap-200);
     margin: 0;
     padding: 0;
     list-style: none;
-  }
-
-  .blog-list__grid > li {
-    display: flex;
-  }
-
-  .blog-list__grid :global(.post) {
-    flex: 1 1 auto;
   }
 
   @media (max-width: 639.98px) {
