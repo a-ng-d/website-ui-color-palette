@@ -76,7 +76,7 @@ Names drive the structure in Penpot:
 
 Open the **Synchronize palette** menu in the top bar (in a narrow plugin window, it sits in the single actions menu) and choose **Sync with local tokens**. A message reports how many tokens and themes were created or updated.
 
-<!-- TODO(asset): Screen Studio clip, 10–15 s, Penpot in light mode, plugin open on a palette named "brand" with two source colors (Brand Blue, Gray), the Tailwind preset and two color modes (Light, Dark). 1) Zoom on the Synchronize palette menu and open it. 2) Click Sync with local tokens; let the confirmation message show. 3) Cut to Penpot's Tokens panel: expand the brand folder to show the sets brand/Light and brand/Dark, then expand brand_blue to show 50…950. 4) Open Edit themes, select the Light theme of the brand group and tick the brand/Light set; repeat for Dark with brand/Dark. Do not show a theme switch changing shades. File: public/videos/sync-a-color-palette-to-penpot-design-tokens-sync.mp4. Caption line: [Sync a palette with Penpot design tokens from the Synchronize palette menu](/videos/sync-a-color-palette-to-penpot-design-tokens-sync.mp4) -->
+[Sync a palette with Penpot design tokens from the Synchronize palette menu](/videos/sync-a-color-palette-to-penpot-design-tokens-sync.mp4)
 
 ## What does the sync create in Penpot?
 
