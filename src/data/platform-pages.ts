@@ -1058,10 +1058,6 @@ export const claudePage: PlatformPage = {
           ],
         },
         {
-          label: 'preview_palette',
-          values: ['Renders the palette as an inline image', 'No'],
-        },
-        {
           label: 'list_published_palettes',
           values: ['Browses the palettes shared by the community', 'No'],
         },
