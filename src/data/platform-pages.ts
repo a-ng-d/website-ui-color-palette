@@ -1051,10 +1051,6 @@ export const claudePage: PlatformPage = {
           values: ['Extracts the dominant colors of an image URL', 'No'],
         },
         {
-          label: 'generate_colors_from_prompt',
-          values: ['Turns a description into source colors', 'No'],
-        },
-        {
           label: 'generate_code',
           values: [
             'Exports CSS, Tailwind, SwiftUI, DTCG tokens and more',

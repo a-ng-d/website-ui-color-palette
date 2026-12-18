@@ -95,7 +95,7 @@ The AI picks the source colors; how accessible they are depends on the scale and
 - **One result at a time** — generating again replaces the previous result.
 - **It needs the AI service** — if the request can't complete, you see an error message, with no detail on why.
 
-Outside the design tools, the MCP server's `generate_colors_from_prompt` tool does the same job from Claude or any MCP client, with a prompt of up to 500 characters ([MCP palette tools](https://docs.ui-color-palette.com/mcp/tools/palette#generate_colors_from_prompt)).
+Outside the design tools, in Claude or any MCP client, describe the palette to the assistant: it proposes the source colors itself, and the MCP server's `get_palette` tool scales them ([MCP palette tools](https://docs.ui-color-palette.com/mcp/tools/palette#get_palette)).
 
 ## Try it
 

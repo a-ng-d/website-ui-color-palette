@@ -1615,7 +1615,7 @@ export const aiPage: CapabilityPage = {
       id: 'where',
       title: 'Where you can generate a palette from a prompt',
       intro:
-        'The same AI generation runs in the design-tool plugins and through the MCP server.',
+        'The AI generation runs in the design-tool plugins. In Claude and other MCP clients, the assistant proposes the source colors itself.',
       caption: 'AI palette generation per surface',
       rowHeader: 'Surface',
       columns: ['How', 'What you get'],
@@ -1631,7 +1631,7 @@ export const aiPage: CapabilityPage = {
           label: 'Claude and MCP clients',
           href: '/claude',
           values: [
-            'generate_colors_from_prompt, with a prompt of up to 500 characters',
+            'Describe the palette; the assistant proposes the source colors',
             'Source colors ready for get_palette',
           ],
         },
@@ -1667,7 +1667,7 @@ export const aiPage: CapabilityPage = {
       },
       {
         question: 'Can I generate a palette from a prompt in Claude or Cursor?',
-        answer: `Yes, through the MCP server: generate_colors_from_prompt turns a description of up to 500 characters into source colors, and get_palette scales them (see ${htmlLink('/claude', 'UI Color Palette for Claude')}).`,
+        answer: `Yes, through the MCP server: describe the palette, the assistant proposes the source colors itself, and get_palette scales them (see ${htmlLink('/claude', 'UI Color Palette for Claude')}).`,
       },
     ],
   },
